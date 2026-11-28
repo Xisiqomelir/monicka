@@ -2,6 +2,16 @@
 
 An international, self-hosted, three-round social guessing game for two teams. Monicka runs in a browser and renders its cards directly from JSON. The initial collection contains 250 original clues across five modular packs, spanning popular culture, history, science, technology, nature and everyday life.
 
+## Origins and acknowledgements
+
+Monicka is an unofficial, independently developed browser implementation inspired by [Monikers](https://www.cmyk.games/products/monikers), the party game created by **Alex Hague and Justin Vickers**, itself based on the traditional guessing game Celebrities. We gratefully acknowledge Hague and Vickers for their design and for making the original print-and-play game available under [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+- Original game and designers: [CMYK — Monikers](https://www.cmyk.games/products/monikers).
+- Original print-and-play edition: [Monikers Print and Play PDF, shared by Alex Hague on BoardGameGeek](https://boardgamegeek.com/filepage/109438/monikers-print-and-play-pdf).
+- Original licence: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) ([legal code](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode)).
+
+Web implementation by Bishmer J. Sekaran with ChatGPT assistance, 2026. Changes from the original game include a mobile pass-the-phone interface, automatic timing and scoring, practice mode, local game persistence, non-overlapping card selection, and an independently written international deck with JSON-based card rendering. The earlier commercial card images have been removed and replaced with original text cards. The project is named Monicka, not Monikers; it is not affiliated with or endorsed by the original designers or publisher. The original name is used here solely for attribution and identification.
+
 ## Gameplay
 
 Pass a phone or tablet between clue-givers. Teams alternate 60-second turns. The same 45 cards are reused across three rounds:
@@ -77,7 +87,11 @@ The compiler validates pack size, schema version, unique IDs and names, required
 
 ## Licensing
 
-Original software and card descriptions are licensed under [GNU GPL version 3 only](LICENSE). See [COPYRIGHT.md](COPYRIGHT.md) for scope and third-party rights. Monicka is an independent implementation of traditional three-round guessing-game mechanics.
+The independently authored software and original card descriptions are licensed under [GNU GPL version 3 only](LICENSE), to the extent that the project author holds the relevant rights. See [COPYRIGHT.md](COPYRIGHT.md). This licence does not extend to protected third-party material or purport to relicense the original Monikers game.
+
+Any protected material derived from the original Monikers print-and-play edition remains subject to **CC BY-NC-SA 4.0**: retain appropriate attribution and licence links, identify modifications, use such material only for noncommercial purposes, and distribute adaptations of that material under the same licence (or a permitted compatible licence). Do not use the name Monikers as the name of an adaptation. Obtain separate permission from the relevant rights holders for commercial use of their protected material. Monicka is intended as a noncommercial fan project; no commercial rights to Monikers are granted here.
+
+GPLv3 and CC BY-NC-SA 4.0 are not compatible licences for a single copyright adaptation. The GPL applies only to independently authored material, not to adaptations of protected Monikers content. Traditional game mechanics are not claimed as proprietary. See Creative Commons' [compatible licences list](https://creativecommons.org/compatible-licenses/). No restriction on independently authored GPL-covered code is added by this acknowledgement. Anyone distributing a modified version must respect the applicable licences and keep separately licensed materials distinct.
 
 ## Updates
 
