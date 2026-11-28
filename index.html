@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<!-- SPDX-License-Identifier: GPL-3.0-only -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Monicka</title>
+<style>
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body {
+    font-family: system-ui, -apple-system, sans-serif;
+    background: #121212;
+    color: #f5f5f5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    height: 100dvh;
+    margin: 0;
+    padding: 8px 12px 6px;
+    overflow: hidden;
+  }
+  .scoreboard {
+    display: flex;
+    gap: 8px;
+    width: 100%;
+    max-width: 420px;
+  }
+  .team-box {
+    flex: 1;
+    background: #1c1c1c;
+    border: 2px solid #333;
+    border-radius: 10px;
+    padding: 6px 9px;
+    cursor: pointer;
+  }
+  .team-box.active {
+    border-color: #3498db;
+    background: #182838;
+  }
+  .team-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 800;
+    font-size: 0.95rem;
+  }
+  .team-score {
+    font-size: 1.2rem;
+    color: #4ecdc4;
+  }
+  .round-splits {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.72rem;
+    color: #999;
+    margin-top: 3px;
+    font-weight: 600;
+  }
+  .round-splits span.cur {
+    color: #fff;
+    font-weight: 800;
+  }
+  .hud {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 420px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #bbb;
+    margin-top: 5px;
+  }
+  .practice-pill {
+    background: #8e44ad;
+    color: #fff;
+    font-size: 0.7rem;
+    padding: 2px 6px;
+    border-radius: 6px;
+    margin-left: 6px;
+    text-transform: uppercase;
+  }
+  .rule-banner {
+    width: 100%;
+    max-width: 420px;
+    background: #1b222a;
+    border-left: 3px solid #3498db;
+    border-radius: 6px;
+    padding: 6px 10px;
+    font-size: 0.78rem;
+    line-height: 1.3;
+    color: #d6e4f0;
+    margin-top: 5px;
+  }
+  .top-bar {
+    display: flex;
+    gap: 6px;
+    width: 100%;
+    max-width: 420px;
+    margin-top: 6px;
+  }
+  .timer-btn {
+    flex: 2.2;
+    background: #3498db;
+    color: #fff;
+    padding: 10px 6px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+  }
+  .new-btn {
+    flex: 1.3;
+    background: #2c2c2c;
+    color: #ccc;
+    padding: 10px 4px;
+    font-size: 0.76rem;
+    font-weight: 700;
+    border: 1px solid #444;
+    border-radius: 10px;
+    cursor: pointer;
+  }
+  .prac-btn {
+    flex: 0.9;
+    background: #2a1f33;
+    color: #d7bde2;
+    padding: 10px 4px;
+    font-size: 0.76rem;
+    font-weight: 700;
+    border: 1px solid #6c3483;
+    border-radius: 10px;
+    cursor: pointer;
+  }
+  .card-wrap {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    max-width: 420px;
+    margin: 6px 0;
+    overflow: hidden;
+  }
+  .card-wrap img {
+    max-height: 100%;
+    max-width: 100%;
+    border-radius: 14px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.6);
+    background: #fff;
+  }
+  .placeholder {
+    background: #1e1e1e;
+    border: 2px solid #333;
+    border-radius: 16px;
+    padding: 18px;
+    width: 100%;
+    text-align: center;
+    font-size: 1.05rem;
+    line-height: 1.45;
+  }
+  .thumb-card {
+    position: relative;
+    margin: 2px;
+  }
+  .thumb-card img {
+    height: 76px;
+    border-radius: 6px;
+    border: 1px solid #444;
+    display: block;
+    background: #fff;
+  }
+  .thumb-card.skipped img {
+    border-color: #e74c3c;
+    opacity: 0.85;
+  }
+  .badge-pts {
+    position: absolute;
+    bottom: 2px;
+    right: 2px;
+    background: #111;
+    color: #4ecdc4;
+    font-size: 0.7rem;
+    font-weight: 800;
+    padding: 1px 4px;
+    border-radius: 4px;
+  }
+  .badge-skip {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(-12deg);
+    background: #e74c3c;
+    color: #fff;
+    font-size: 0.72rem;
+    font-weight: 900;
+    letter-spacing: 0.05em;
+    padding: 2px 6px;
+    border-radius: 4px;
+    border: 1px solid #fff;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.7);
+  }
+  .tally-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 6px;
+    margin: 10px 0;
+  }
+  .tally-btn {
+    background: #2b2b2b;
+    color: #fff;
+    border: 1px solid #555;
+    border-radius: 10px;
+    padding: 10px 0;
+    font-size: 1rem;
+    font-weight: 800;
+    cursor: pointer;
+  }
+  .tally-done {
+    width: 100%;
+    background: #2ecc71;
+    color: #111;
+    border: none;
+    border-radius: 10px;
+    padding: 12px;
+    font-size: 0.98rem;
+    font-weight: 800;
+    cursor: pointer;
+  }
+  .controls {
+    display: flex;
+    gap: 12px;
+    width: 100%;
+    max-width: 420px;
+  }
+  .controls button {
+    flex: 1;
+    padding: 14px;
+    font-size: 1.1rem;
+    font-weight: 800;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+  }
+  .skip { background: #444; color: #fff; }
+  .got { background: #2ecc71; color: #111; }
+  .credits {
+    width: 100%;
+    max-width: 420px;
+    margin-top: 5px;
+    text-align: center;
+    font-size: 0.65rem;
+    line-height: 1.25;
+    color: #777;
+  }
+  .json-card { background:#fffdf8;color:#151515;border-radius:14px;width:min(100%, 330px);max-height:100%;aspect-ratio:5/7;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:clamp(10px,3vw,22px);gap:8px;box-shadow:0 8px 24px #0008;overflow:auto;text-align:center; }
+  .card-name { font-size:clamp(1.2rem,5vw,1.9rem);font-weight:850;line-height:1.1;overflow-wrap:anywhere; }
+  .card-summary { font-size:clamp(.85rem,3.6vw,1.15rem);line-height:1.35;flex:1;display:flex;align-items:center; }
+  .card-category { border-top:2px dotted #bbb;padding-top:8px;width:100%;font-weight:800;color:var(--accent);text-transform:uppercase;font-size:.78rem; }
+  .card-points { background:var(--accent);color:white;border-radius:12px;padding:5px 18px;font-size:1.65rem;font-weight:850;line-height:1; }
+  .card-points small { display:block;font-size:.65rem;margin-top:4px; }
+  .mini-card { width:96px;height:76px;aspect-ratio:auto;padding:6px;justify-content:center;border:2px solid var(--accent);border-radius:6px;box-shadow:none; }
+  .mini-card .card-name { font-size:.72rem; }
+  .thumb-card.skipped .mini-card { border-color:#e74c3c; }
+  .card-wrap { min-height:0; }
+</style>
+</head>
+<body>
+  <div class="scoreboard">
+    <div class="team-box active" id="boxA" onclick="setTeam('A')">
+      <div class="team-header">
+        <span>TEAM A</span>
+        <span class="team-score" id="scoreA">0</span>
+      </div>
+      <div class="round-splits" id="splitsA">
+        <span>R1: 0</span><span>R2: 0</span><span>R3: 0</span>
+      </div>
+    </div>
+    <div class="team-box" id="boxB" onclick="setTeam('B')">
+      <div class="team-header">
+        <span>TEAM B</span>
+        <span class="team-score" id="scoreB">0</span>
+      </div>
+      <div class="round-splits" id="splitsB">
+        <span>R1: 0</span><span>R2: 0</span><span>R3: 0</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="hud">
+    <span id="round">Round 1 of 3</span>
+    <span id="timer">60s</span>
+    <span id="left">Left: 45</span>
+  </div>
+
+  <div class="rule-banner" id="ruleBanner"></div>
+
+  <div class="top-bar">
+    <button class="timer-btn" id="startBtn" onclick="startTurn()">Start Team A Turn</button>
+    <button class="new-btn" id="newBtn" onclick="newGame(false, false)">New Deck</button>
+    <button class="prac-btn" onclick="newGame(false, true)">Practice</button>
+  </div>
+
+  <div class="card-wrap" id="stage">
+    <div class="placeholder">Tap <b>Start Team A Turn</b> to draw the first card.</div>
+  </div>
+
+  <div class="controls">
+    <button class="skip" onclick="skipCard()">Skip</button>
+    <button class="got" onclick="gotCard()">Got It!</button>
+  </div>
+
+  <footer class="credits">
+    Independent implementation of the traditional three-round guessing game.<br>
+    Monicka · Copyright © 2026 Bishmer J. Sekaran · GPL-3.0-only
+  </footer>
+
+<script>
+  let ALL_CARDS = [];
+  let CARD_BY_ID = new Map();
+  const DECK_SIZE = 45;
+  const PRACTICE_SIZE = 15;
+  const STORAGE_KEY = "monikers_state_v9";
+  const USED_KEY = "monikers_used_pool_v2";
+  const USED_TTL_MS = 2 * 60 * 60 * 1000;
+
+  const ROUND_RULES = {
+    1: "<b>ROUND 1:</b> Use any words, sounds, or gestures except the name itself, including the clue text on the card. If you say any part of the name, you must skip that card this turn.",
+    2: "<b>ROUND 2:</b> Use <b>only one word</b>, which can be anything except the name itself. You can repeat that word as many times as you like, but <b>no sounds or gestures</b>.",
+    3: "<b>ROUND 3:</b> <b>Just charades.</b> No words. Sound effects are OK."
+  };
+
+
+  let state = {
+    session: [],
+    deck: [],
+    round: 1,
+    team: "A",
+    scores: { A: [0, 0, 0], B: [0, 0, 0] },
+    practice: false
+  };
+  let usedSet = new Set();
+  let usedTs = Date.now();
+  let timeLeft = 60, interval = null, active = false;
+  let turnGot = [], turnSkipped = [], turnPoints = 0, pendingRoundAdvance = false;
+
+  function totalScore(t) {
+    const arr = (state.scores && Array.isArray(state.scores[t])) ? state.scores[t] : [0, 0, 0];
+    return arr.reduce((a, b) => a + (Number(b) || 0), 0);
+  }
+
+  function getCardPoints(id) { return CARD_BY_ID.get(id).points; }
+  function escapeHTML(value) {
+    return String(value).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  }
+  const COLORS = {"Nature":"#539447","Historical Figure":"#c13f32","Historical Event":"#c13f32","Politics":"#c13f32","Science & Invention":"#348b75","Business & Technology":"#5966bb","Arts":"#9560b6","Arts & Literature":"#9560b6","Film & Television":"#007f9e","Music":"#9560b6","Exploration":"#976b24","Religion & Philosophy":"#946a25","Economics & Finance":"#267c83"};
+  function cardHTML(id, mini=false) {
+    const c = CARD_BY_ID.get(id);
+    if (!c) throw new Error("Unknown card: " + id);
+    const color = COLORS[c.category] || "#555";
+    return `<article class="json-card ${mini ? 'mini-card' : ''}" style="--accent:${color}"><div class="card-name">${escapeHTML(c.name)}</div>${mini ? '' : `<div class="card-summary">${escapeHTML(c.summary)}</div><div class="card-category">${escapeHTML(c.category)}</div><div class="card-points">${c.points}<small>${c.points===1?'POINT':'POINTS'}</small></div>`}</article>`;
+  }
+
+  function startupCleanup() {
+    try {
+      const raw = JSON.parse(localStorage.getItem(USED_KEY) || "null");
+      if (!raw) return;
+      const ts = Array.isArray(raw) ? 0 : (Number(raw.ts) || 0);
+      if (Date.now() - ts > USED_TTL_MS) {
+        localStorage.removeItem(USED_KEY);
+        localStorage.removeItem(STORAGE_KEY);
+      }
+    } catch (e) {
+      localStorage.removeItem(USED_KEY);
+      localStorage.removeItem(STORAGE_KEY);
+    }
+  }
+
+  function loadUsed() {
+    try {
+      const raw = JSON.parse(localStorage.getItem(USED_KEY) || "null");
+      if (raw && Array.isArray(raw.cards)) {
+        usedSet = new Set(raw.cards);
+        usedTs = Number(raw.ts) || Date.now();
+      }
+    } catch (e) {}
+  }
+
+  function saveUsed() {
+    try {
+      localStorage.setItem(USED_KEY, JSON.stringify({ cards: [...usedSet], ts: usedTs }));
+    } catch (e) {}
+  }
+
+  function shuffle(arr) {
+    const a = [...arr];
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [a[i], a[j]] = [a[j], a[i]];
+    }
+    return a;
+  }
+
+  function saveState() {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+    } catch (e) {}
+  }
+
+  function renderSplits(t) {
+    const arr = (state.scores && Array.isArray(state.scores[t])) ? state.scores[t] : [0, 0, 0];
+    return arr.map((val, i) =>
+      `<span class="${state.round === i + 1 ? "cur" : ""}">R${i + 1}: ${Number(val) || 0}</span>`
+    ).join("");
+  }
+
+  function syncHeader() {
+    const remainingPool = ALL_CARDS.filter(c => !usedSet.has(c)).length;
+    document.getElementById("scoreA").innerText = totalScore("A");
+    document.getElementById("scoreB").innerText = totalScore("B");
+    document.getElementById("splitsA").innerHTML = renderSplits("A");
+    document.getElementById("splitsB").innerHTML = renderSplits("B");
+    document.getElementById("boxA").classList.toggle("active", state.team === "A");
+    document.getElementById("boxB").classList.toggle("active", state.team === "B");
+
+    const badge = state.practice ? `<span class="practice-pill">Practice</span>` : "";
+    document.getElementById("round").innerHTML = `Round ${state.round} of 3${badge}`;
+    document.getElementById("left").innerText = "Left: " + state.deck.length;
+    document.getElementById("ruleBanner").innerHTML = ROUND_RULES[state.round] || ROUND_RULES[1];
+    document.getElementById("startBtn").innerText = `Start Team ${state.team} Turn`;
+    document.getElementById("newBtn").innerText = `New Deck (${remainingPool})`;
+  }
+
+  function setTeam(t) {
+    if (active) return;
+    state.team = t;
+    saveState();
+    syncHeader();
+  }
+
+  function newGame(skipConfirm = false, isPractice = false) {
+    if (!ALL_CARDS.length) return;
+    let unseen = ALL_CARDS.filter(c => !usedSet.has(c));
+
+    if (isPractice) {
+      if (!skipConfirm && !confirm(`Start a ${PRACTICE_SIZE}-card Practice Game? (Does not mark cards as used in the main pool)`)) return;
+      const pool = unseen.length >= PRACTICE_SIZE ? unseen : ALL_CARDS;
+      clearInterval(interval);
+      active = false;
+      pendingRoundAdvance = false;
+      const session = shuffle(pool).slice(0, PRACTICE_SIZE);
+      state = {
+        session,
+        deck: shuffle(session),
+        round: 1,
+        team: "A",
+        scores: { A: [0, 0, 0], B: [0, 0, 0] },
+        practice: true
+      };
+      saveState();
+      document.getElementById("timer").innerText = "60s";
+      syncHeader();
+      document.getElementById("stage").innerHTML =
+        `<div class="placeholder"><b>Practice Game (${session.length} cards)</b><br>Main card pool untouched. Tap <b>Start Team A Turn</b>!</div>`;
+      return;
+    }
+
+    if (unseen.length < DECK_SIZE) {
+      if (!skipConfirm && !confirm(`Only ${unseen.length} unseen cards left. Reset the ${ALL_CARDS.length}-card pool and deal a fresh deck?`)) return;
+      usedSet.clear();
+      usedTs = Date.now();
+      saveUsed();
+      unseen = [...ALL_CARDS];
+    } else if (!skipConfirm) {
+      if (!confirm(`Deal 45 new cards from the ${unseen.length} unseen cards (zero overlap with prior games)?`)) return;
+    }
+
+    clearInterval(interval);
+    active = false;
+    pendingRoundAdvance = false;
+
+    if (usedSet.size === 0) usedTs = Date.now();
+    const session = shuffle(unseen).slice(0, Math.min(DECK_SIZE, unseen.length));
+    session.forEach(c => usedSet.add(c));
+    saveUsed();
+
+    state = {
+      session,
+      deck: shuffle(session),
+      round: 1,
+      team: "A",
+      scores: { A: [0, 0, 0], B: [0, 0, 0] },
+      practice: false
+    };
+    saveState();
+    document.getElementById("timer").innerText = "60s";
+    syncHeader();
+    document.getElementById("stage").innerHTML =
+      `<div class="placeholder">Fresh non-overlapping ${session.length}-card deck ready.<br>Tap <b>Start Team A Turn</b>!</div>`;
+  }
+
+
+  function showTallyPrompt(reasonTitle, isRoundEnd) {
+    clearInterval(interval);
+    active = false;
+    pendingRoundAdvance = isRoundEnd;
+    turnPoints = turnGot.reduce((sum, src) => sum + getCardPoints(src), 0);
+
+    const gotThumbs = turnGot.map(src => {
+      const pts = getCardPoints(src);
+      return `<div class="thumb-card">
+        ${cardHTML(src, true)}
+        <span class="badge-pts">+${pts}</span>
+      </div>`;
+    });
+
+    const skipThumbs = turnSkipped.map(src =>
+      `<div class="thumb-card skipped">
+        ${cardHTML(src, true)}
+        <span class="badge-skip">SKIP</span>
+      </div>`
+    );
+
+    const allThumbs = [...gotThumbs, ...skipThumbs].join("");
+
+    document.getElementById("stage").innerHTML = `
+      <div class="placeholder" style="padding:12px;overflow-y:auto;max-height:100%;">
+        <b>${reasonTitle}</b><br>
+        <span style="font-size:0.88rem;color:#bbb;">
+          Team ${state.team} (R${state.round}): <b>${turnGot.length}</b> got, <b style="color:#e74c3c;">${turnSkipped.length}</b> skipped
+        </span>
+        <div style="margin:6px 0;display:flex;flex-wrap:wrap;justify-content:center;">
+          ${allThumbs || "<span style='color:#777;font-size:0.88rem;'>No cards played</span>"}
+        </div>
+        <div style="font-size:1.1rem;font-weight:800;color:#4ecdc4;">
+          Round ${state.round} Turn Points: <span id="turnPtsDisplay">${turnPoints}</span>
+        </div>
+        <div class="tally-grid">
+          <button class="tally-btn" onclick="addTurnPts(-1)">-1</button>
+          <button class="tally-btn" onclick="addTurnPts(1)">+1</button>
+          <button class="tally-btn" onclick="addTurnPts(2)">+2</button>
+          <button class="tally-btn" onclick="addTurnPts(3)">+3</button>
+          <button class="tally-btn" onclick="addTurnPts(4)">+4</button>
+        </div>
+        <button class="tally-done" onclick="commitTurnScore()">
+          Add +${turnPoints} to Team ${state.team} (R${state.round}) &amp; Continue
+        </button>
+      </div>`;
+  }
+
+  function addTurnPts(pts) {
+    turnPoints = Math.max(0, turnPoints + pts);
+    document.getElementById("turnPtsDisplay").innerText = turnPoints;
+    document.querySelector(".tally-done").innerText =
+      `Add +${turnPoints} to Team ${state.team} (R${state.round}) & Continue`;
+  }
+
+  function commitTurnScore() {
+    state.scores[state.team][state.round - 1] += turnPoints;
+    turnGot = [];
+    turnSkipped = [];
+    turnPoints = 0;
+
+    if (pendingRoundAdvance) {
+      pendingRoundAdvance = false;
+      const totA = totalScore("A");
+      const totB = totalScore("B");
+      if (state.round < 3) {
+        state.round++;
+        state.deck = shuffle(state.session);
+        state.team = totA <= totB ? "A" : "B";
+        saveState();
+        syncHeader();
+        document.getElementById("timer").innerText = "60s";
+        document.getElementById("stage").innerHTML =
+          `<div class="placeholder"><b>Round ${state.round} Ready!</b><br>Score: Team A ${totA} – ${totB} Team B<br>Team ${state.team} trails and goes first.<br><br><span style="font-size:0.9rem;color:#d6e4f0;">${ROUND_RULES[state.round]}</span></div>`;
+      } else {
+        saveState();
+        syncHeader();
+        const winner = totA === totB
+          ? "It's a Tie!"
+          : `Team ${totA > totB ? "A" : "B"} Wins!`;
+        document.getElementById("stage").innerHTML = `
+          <div class="placeholder">
+            <b>Game Over — ${winner}</b><br><br>
+            <div style="font-size:0.95rem;text-align:left;max-width:260px;margin:0 auto;">
+              <b>Team A:</b> ${totA} &nbsp;<span style="color:#999;">(R1: ${state.scores.A[0]}, R2: ${state.scores.A[1]}, R3: ${state.scores.A[2]})</span><br>
+              <b>Team B:</b> ${totB} &nbsp;<span style="color:#999;">(R1: ${state.scores.B[0]}, R2: ${state.scores.B[1]}, R3: ${state.scores.B[2]})</span>
+            </div><br>
+            <button class="tally-done" onclick="newGame(false, false)">Deal Next Non-Overlapping Game</button>
+          </div>`;
+      }
+      return;
+    }
+
+    state.deck = shuffle(state.deck);
+    state.team = state.team === "A" ? "B" : "A";
+    saveState();
+    syncHeader();
+    document.getElementById("timer").innerText = "60s";
+    document.getElementById("stage").innerHTML =
+      `<div class="placeholder">Pass the phone to <b>Team ${state.team}</b>!<br>Tap <b>Start Team ${state.team} Turn</b>.</div>`;
+  }
+
+  function render() {
+    syncHeader();
+    if (!active) return;
+
+    if (state.deck.length === 0) {
+      showTallyPrompt(`Round ${state.round} Complete!`, true);
+      return;
+    }
+
+    document.getElementById("stage").innerHTML = `${cardHTML(state.deck[0])}`;
+  }
+
+  function startTurn() {
+    if (active || !ALL_CARDS.length || document.querySelector(".tally-grid")) return;
+    if (state.deck.length === 0) {
+      state.deck = shuffle(state.session);
+      saveState();
+    }
+    clearInterval(interval);
+    turnGot = [];
+    turnSkipped = [];
+    turnPoints = 0;
+    timeLeft = 60;
+    active = true;
+    document.getElementById("timer").innerText = timeLeft + "s";
+    render();
+    interval = setInterval(() => {
+      timeLeft--;
+      document.getElementById("timer").innerText = timeLeft + "s";
+      if (timeLeft <= 0) {
+        showTallyPrompt("Time's Up!", false);
+      }
+    }, 1000);
+  }
+
+  function gotCard() {
+    if (active && state.deck.length) {
+      const card = state.deck.shift();
+      turnGot.push(card);
+      turnPoints += getCardPoints(card);
+      saveState();
+      render();
+    }
+  }
+
+  function skipCard() {
+    if (active && state.deck.length > 1) {
+      const card = state.deck.shift();
+      turnSkipped.push(card);
+      state.deck.push(card);
+      saveState();
+      render();
+    }
+  }
+
+  async function boot() {
+  try {
+    const response = await fetch("./cardlist.json", {cache:"no-store"});
+    if (!response.ok) throw new Error("Cannot load cardlist.json: " + response.status);
+    const cards = await response.json();
+    if (!Array.isArray(cards) || cards.length < DECK_SIZE) throw new Error("At least 45 cards required");
+    for (const c of cards) {
+      if (!c || typeof c.id !== "string" || CARD_BY_ID.has(c.id) || ![c.name,c.category,c.summary].every(v=>typeof v==="string" && v.trim()) || !Number.isInteger(c.points) || c.points<1 || c.points>5) throw new Error("Invalid card data");
+      CARD_BY_ID.set(c.id,c);
+    }
+    ALL_CARDS = [...CARD_BY_ID.keys()];
+    startupCleanup();
+    loadUsed();
+    usedSet = new Set([...usedSet].filter(id => CARD_BY_ID.has(id)));
+    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "null");
+    if (saved && Array.isArray(saved.session) && saved.session.length && Array.isArray(saved.scores?.A) && Array.isArray(saved.deck) && [...saved.session,...saved.deck].every(id=>CARD_BY_ID.has(id))) {
+      state = saved;
+      syncHeader();
+    } else {
+      newGame(true, false);
+    }
+  } catch (e) {
+    document.getElementById("stage").innerHTML =
+      `<div class="placeholder"><b>Startup Error:</b> ${escapeHTML(e.message)}<br><br><button class="tally-done" onclick="localStorage.removeItem(STORAGE_KEY);localStorage.removeItem(USED_KEY);location.reload();">Reset Storage &amp; Reload</button></div>`;
+  }
+  }
+  boot();
+</script>
+</body>
+</html>

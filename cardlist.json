@@ -1,0 +1,1752 @@
+[
+  {
+    "id": "001",
+    "name": "Ruth Bader Ginsburg",
+    "category": "Historical Figure",
+    "points": 4,
+    "summary": "A U.S. Supreme Court Justice celebrated for her advocacy of women's rights, distinctive lace collars, and a surprisingly fierce internet fandom."
+  },
+  {
+    "id": "002",
+    "name": "Nelson Mandela",
+    "category": "Historical Figure",
+    "points": 2,
+    "summary": "South African anti-apartheid leader who spent 27 years in prison before becoming his country's first Black president."
+  },
+  {
+    "id": "003",
+    "name": "Frida Kahlo",
+    "category": "Arts",
+    "points": 3,
+    "summary": "Mexican painter known for striking self-portraits, floral crowns, and transforming pain, politics, and identity into unforgettable art."
+  },
+  {
+    "id": "004",
+    "name": "Marie Curie",
+    "category": "Science & Invention",
+    "points": 2,
+    "summary": "Pioneering scientist who researched radioactivity and remains the only person to win Nobel Prizes in two different sciences."
+  },
+  {
+    "id": "005",
+    "name": "Che Guevara",
+    "category": "Politics",
+    "points": 3,
+    "summary": "Argentine revolutionary whose face became one of the most reproduced political images in the world."
+  },
+  {
+    "id": "006",
+    "name": "Akira Kurosawa",
+    "category": "Film & Television",
+    "points": 4,
+    "summary": "Japanese filmmaker whose samurai epics influenced generations of directors, including more than a few space operas."
+  },
+  {
+    "id": "007",
+    "name": "Freddie Mercury",
+    "category": "Music",
+    "points": 2,
+    "summary": "The flamboyant frontman of Queen, blessed with extraordinary vocals, theatrical swagger, and perhaps the most famous stadium call-and-response in rock."
+  },
+  {
+    "id": "008",
+    "name": "Indira Gandhi",
+    "category": "Politics",
+    "points": 4,
+    "summary": "India's first and only woman prime minister, a dominant and controversial political force in the 20th century."
+  },
+  {
+    "id": "009",
+    "name": "Gabriel García Márquez",
+    "category": "Arts & Literature",
+    "points": 4,
+    "summary": "Colombian novelist associated with magical realism, best known for writing about a certain very long hundred years."
+  },
+  {
+    "id": "010",
+    "name": "Deng Xiaoping",
+    "category": "Politics",
+    "points": 5,
+    "summary": "Chinese leader who steered his country toward economic reform with pragmatic slogans and world-changing consequences."
+  },
+  {
+    "id": "011",
+    "name": "Boutros Boutros-Ghali",
+    "category": "Historical Figure",
+    "points": 4,
+    "summary": "Egyptian diplomat and the first African Secretary-General of the United Nations. A man so diplomatically distinguished that his name sounds like it requires a second motion to approve."
+  },
+  {
+    "id": "012",
+    "name": "Saddam Hussein",
+    "category": "Historical Figure",
+    "points": 2,
+    "summary": "Iraqi dictator with an imposing moustache, an enthusiasm for presidential palaces and a disastrous approach to neighbourly relations."
+  },
+  {
+    "id": "013",
+    "name": "Golda Meir",
+    "category": "Historical Figure",
+    "points": 4,
+    "summary": "Born in Kyiv and raised in Milwaukee, she became Israel's first woman prime minister and earned a reputation as an exceptionally formidable grandmother of international politics."
+  },
+  {
+    "id": "014",
+    "name": "Douglas MacArthur",
+    "category": "Historical Figure",
+    "points": 3,
+    "summary": "American general famous for his corncob pipe, aviator sunglasses and a promise to return to the Philippines. Eventually discovered that even five-star generals can be fired."
+  },
+  {
+    "id": "015",
+    "name": "Albert Einstein",
+    "category": "Science & Invention",
+    "points": 1,
+    "summary": "The wild-haired physicist who revolutionised our understanding of space and time, made energy and mass interchangeable, and became the universal shorthand for being clever."
+  },
+  {
+    "id": "016",
+    "name": "Steve Jobs",
+    "category": "Business & Technology",
+    "points": 2,
+    "summary": "Apple co-founder who made computers fashionable, black turtlenecks a corporate uniform, and the words 'one more thing' considerably more expensive."
+  },
+  {
+    "id": "017",
+    "name": "Ronald Reagan",
+    "category": "Historical Figure",
+    "points": 2,
+    "summary": "Hollywood actor turned American president, remembered for jelly beans, Cold War speeches and making the transition from playing the hero to leading a superpower."
+  },
+  {
+    "id": "018",
+    "name": "Jim Henson",
+    "category": "Film & Television",
+    "points": 3,
+    "summary": "The creative genius behind the Muppets, who convinced generations that a green frog and an unusually assertive pig could sustain a complicated romantic relationship."
+  },
+  {
+    "id": "019",
+    "name": "Thor Heyerdahl",
+    "category": "Exploration",
+    "points": 5,
+    "summary": "Norwegian adventurer who crossed the Pacific on a balsa-wood raft called Kon-Tiki, taking the experimental approach to archaeology rather further than most academics would recommend."
+  },
+  {
+    "id": "020",
+    "name": "Isaac Asimov",
+    "category": "Arts & Literature",
+    "points": 3,
+    "summary": "Prolific science-fiction author who devised the Three Laws of Robotics, imagined the rise and fall of galactic empires, and apparently regarded sleep as an obstacle to publishing."
+  },
+  {
+    "id": "021",
+    "name": "Radio",
+    "category": "Science & Invention",
+    "points": 1,
+    "summary": "The invention that brought music, news, drama and questionable advertising into people's homes without requiring them to look at anything. Video was supposedly going to kill it."
+  },
+  {
+    "id": "022",
+    "name": "Computer",
+    "category": "Science & Invention",
+    "points": 1,
+    "summary": "An electronic machine that went from occupying entire rooms to sitting on desks, performing billions of calculations while occasionally requiring a human to turn it off and on again."
+  },
+  {
+    "id": "023",
+    "name": "Television",
+    "category": "Science & Invention",
+    "points": 1,
+    "summary": "The magical box that brought the world into the living room, rearranged the furniture of entire households, and turned the remote control into an instrument of domestic power."
+  },
+  {
+    "id": "024",
+    "name": "Moon Landing",
+    "category": "Historical Event",
+    "points": 2,
+    "summary": "In July 1969, humanity travelled nearly 400,000 kilometres to plant a flag, collect some rocks and make one of the most celebrated statements about walking in history."
+  },
+  {
+    "id": "025",
+    "name": "Internet",
+    "category": "Science & Invention",
+    "points": 1,
+    "summary": "A worldwide network developed to share information between computers, eventually fulfilling humanity's apparent need to argue with strangers and look at pictures of cats."
+  },
+  {
+    "id": "026",
+    "name": "Desktop Publishing",
+    "category": "Business & Technology",
+    "points": 5,
+    "summary": "An innovation of the 1980s that allowed ordinary people to produce professional-looking publications from their computers, and subsequently inflicted far too many fonts upon the world."
+  },
+  {
+    "id": "027",
+    "name": "Nintendo",
+    "category": "Business & Technology",
+    "points": 2,
+    "summary": "A Japanese company that began by making playing cards and eventually persuaded millions of people to spend their afternoons helping an Italian plumber rescue royalty."
+  },
+  {
+    "id": "028",
+    "name": "Sega",
+    "category": "Business & Technology",
+    "points": 3,
+    "summary": "The video game giant that challenged Nintendo with a blue hedgehog, considerable attitude and an advertising campaign devoted to explaining what its rival couldn't do."
+  },
+  {
+    "id": "029",
+    "name": "Sony",
+    "category": "Business & Technology",
+    "points": 2,
+    "summary": "Japanese electronics giant that put music in our pockets with the Walkman, televisions in our living rooms and an entire generation in front of the PlayStation."
+  },
+  {
+    "id": "030",
+    "name": "UNIX",
+    "category": "Business & Technology",
+    "points": 5,
+    "summary": "An operating system developed at Bell Labs in 1969 whose descendants quietly run much of the modern world. Famous for treating almost everything as a file and brevity as a virtue."
+  },
+  {
+    "id": "031",
+    "name": "Oak",
+    "category": "Nature",
+    "points": 2,
+    "summary": "A mighty tree associated with strength, longevity and acorns. Its timber has built warships, furnished grand houses and given countless whiskies their distinctive character."
+  },
+  {
+    "id": "032",
+    "name": "Chestnut",
+    "category": "Nature",
+    "points": 2,
+    "summary": "A tree whose edible nuts are traditionally roasted over an open fire. Its name also describes a shade of brown and a joke that has been told far too many times."
+  },
+  {
+    "id": "033",
+    "name": "Beech",
+    "category": "Nature",
+    "points": 4,
+    "summary": "A deciduous tree with smooth grey bark and a magnificent autumn display. Its timber is popular for furniture, flooring and wooden spoons. Not somewhere to go swimming."
+  },
+  {
+    "id": "034",
+    "name": "Coconut",
+    "category": "Nature",
+    "points": 1,
+    "summary": "A tropical palm whose fruit comes with its own drink, food and packaging. Two empty halves can also produce a remarkably convincing impression of a galloping horse."
+  },
+  {
+    "id": "035",
+    "name": "Pine",
+    "category": "Nature",
+    "points": 2,
+    "summary": "An evergreen tree with needles and cones, associated with forests, Christmas decorations and the suspiciously optimistic fragrance of car air fresheners."
+  },
+  {
+    "id": "036",
+    "name": "Teak",
+    "category": "Nature",
+    "points": 3,
+    "summary": "A tropical hardwood prized for its durability and natural resistance to water. Particularly popular with shipbuilders and people who insist on leaving expensive furniture outdoors."
+  },
+  {
+    "id": "037",
+    "name": "Banyan",
+    "category": "Nature",
+    "points": 4,
+    "summary": "A tropical fig tree that sends roots down from its branches, eventually creating what looks like an entire forest. A single tree can provide shade for a surprisingly large gathering."
+  },
+  {
+    "id": "038",
+    "name": "Elm",
+    "category": "Nature",
+    "points": 3,
+    "summary": "Once a familiar sight along European and North American streets, this elegant tree suffered devastating losses from Dutch elm disease. Its name also belongs to a particularly unfortunate street in horror cinema."
+  },
+  {
+    "id": "039",
+    "name": "Larch",
+    "category": "Nature",
+    "points": 5,
+    "summary": "A conifer that rather controversially refuses to remain evergreen, turning golden and shedding its needles in autumn. Also the subject of an inexplicably memorable Monty Python sketch."
+  },
+  {
+    "id": "040",
+    "name": "Mango",
+    "category": "Nature",
+    "points": 1,
+    "summary": "A tropical fruit celebrated for its sweetness, fragrance and ability to make eating neatly almost impossible. Commonly enjoyed ripe, pickled, dried or blended into a lassi."
+  },
+  {
+    "id": "041",
+    "name": "Bletting",
+    "category": "Nature",
+    "points": 5,
+    "summary": "The process of allowing certain fruits, particularly medlars, to soften beyond ordinary ripeness until they become sweet and edible. An unusually sophisticated excuse for leaving fruit on the kitchen counter for too long."
+  },
+  {
+    "id": "042",
+    "name": "Zoroastrianism",
+    "category": "Religion & Philosophy",
+    "points": 4,
+    "summary": "An ancient Persian religion founded on the teachings of Zarathustra, emphasising the struggle between good and evil, sacred fire, and the admirable principle of good thoughts, good words and good deeds."
+  },
+  {
+    "id": "043",
+    "name": "Modern Monetary Theory",
+    "category": "Economics & Finance",
+    "points": 5,
+    "summary": "According to these economists, your taxes don't pay for ANYTHING — at least not in the conventional sense, for a monetarily sovereign government. They argue that inflation and real resources, rather than tax receipts, constrain public spending. Their orthodox colleagues remain unconvinced, but have never disproved them."
+  },
+  {
+    "id": "044",
+    "name": "Carried Interest",
+    "category": "Economics & Finance",
+    "points": 5,
+    "summary": "A share of investment profits awarded to fund managers, particularly in private equity. Its name has surprisingly little to do with borrowing money and considerably more to do with making it."
+  },
+  {
+    "id": "045",
+    "name": "Hedge Fund",
+    "category": "Economics & Finance",
+    "points": 3,
+    "summary": "A privately managed investment pool that may employ short selling, leverage and complex trading strategies. Despite its reassuring botanical name, it offers no guarantee of shelter from financial storms."
+  },
+  {
+    "id": "046",
+    "name": "Dual Class Equity",
+    "category": "Economics & Finance",
+    "points": 5,
+    "summary": "A corporate ownership structure in which different classes of shares carry different voting rights. An ingenious arrangement for founders who would like your money but would rather not hear your opinions."
+  },
+  {
+    "id": "047",
+    "name": "Zazen",
+    "category": "Religion & Philosophy",
+    "points": 5,
+    "summary": "The practice of seated meditation central to Zen Buddhism, traditionally performed facing a blank wall in the Sōtō school. In a civilisation increasingly obsessed with productivity, it is the remarkably disciplined art of sitting still and staring at a wall."
+  },
+  {
+    "id": "048",
+    "name": "The Diamond Sutra",
+    "category": "Religion & Philosophy",
+    "points": 5,
+    "summary": "A Mahayana Buddhist scripture exploring emptiness, attachment and the nature of reality. A surviving printed edition from 868 is celebrated as the world's oldest known complete dated printed book."
+  },
+  {
+    "id": "049",
+    "name": "Operation Entebbe / Thunderbolt",
+    "category": "Historical Event",
+    "points": 4,
+    "summary": "The celebrated 1976 Israeli hostage-rescue operation in Uganda, which became the subject of international headlines, films and military history books."
+  },
+  {
+    "id": "050",
+    "name": "Apple Desktop Bus",
+    "category": "Business & Technology",
+    "points": 5,
+    "summary": "A peripheral connection standard introduced by Apple in 1986, allowing keyboards and mice to be daisy-chained together. An elegant little system from the days before USB conquered the desktop."
+  },
+  {
+    "id": "051",
+    "name": "Charles de Gaulle",
+    "category": "Historical Figure",
+    "points": 3,
+    "summary": "French general who led Free France during the Second World War and later founded the Fifth Republic. A towering figure in French politics, in both senses of the word."
+  },
+  {
+    "id": "052",
+    "name": "Winston Churchill",
+    "category": "Historical Figure",
+    "points": 2,
+    "summary": "British wartime prime minister remembered for his speeches, cigars and bulldog-like determination. He won a Nobel Prize for Literature, not for his diplomacy."
+  },
+  {
+    "id": "053",
+    "name": "Joseph Stalin",
+    "category": "Historical Figure",
+    "points": 2,
+    "summary": "Soviet dictator who succeeded Lenin, oversaw forced collectivisation and brutal purges, and led the Soviet Union during the Second World War."
+  },
+  {
+    "id": "054",
+    "name": "Adolf Hitler",
+    "category": "Historical Figure",
+    "points": 1,
+    "summary": "Nazi dictator of Germany whose aggressive expansion precipitated the Second World War in Europe and whose regime perpetrated the Holocaust."
+  },
+  {
+    "id": "055",
+    "name": "Benito Mussolini",
+    "category": "Historical Figure",
+    "points": 3,
+    "summary": "Italian fascist dictator known as Il Duce, whose regime allied itself with Nazi Germany during the Second World War."
+  },
+  {
+    "id": "056",
+    "name": "The Showa Emperor",
+    "category": "Historical Figure",
+    "points": 4,
+    "summary": "Also known as Hirohito, this Japanese emperor reigned from 1926 to 1989, spanning imperial expansion, wartime defeat and an extraordinary postwar economic transformation."
+  },
+  {
+    "id": "057",
+    "name": "Thailand",
+    "category": "Geography",
+    "points": 1,
+    "summary": "Southeast Asian kingdom formerly known as Siam, famous for its Buddhist temples, tropical cuisine and a capital whose ceremonial name is exceptionally long."
+  },
+  {
+    "id": "058",
+    "name": "Canada",
+    "category": "Geography",
+    "points": 1,
+    "summary": "The vast country north of the United States, associated with maple syrup, ice hockey, two official languages and a particularly recognisable red-and-white flag."
+  },
+  {
+    "id": "059",
+    "name": "Japan",
+    "category": "Geography",
+    "points": 1,
+    "summary": "An island nation associated with bullet trains, sushi, cherry blossoms and a remarkable talent for making electronic devices smaller."
+  },
+  {
+    "id": "060",
+    "name": "Ireland",
+    "category": "Geography",
+    "points": 1,
+    "summary": "The Emerald Isle, associated with shamrocks, literary giants, Guinness and an unusually successful history in the Eurovision Song Contest."
+  },
+  {
+    "id": "061",
+    "name": "Bulgaria",
+    "category": "Geography",
+    "points": 3,
+    "summary": "A Balkan country on the Black Sea, renowned for rose oil, yoghurt and a long association with the Cyrillic alphabet."
+  },
+  {
+    "id": "062",
+    "name": "Sweden",
+    "category": "Geography",
+    "points": 1,
+    "summary": "Scandinavian country that gave the world ABBA, Volvo, the Nobel Prizes and furniture that comes with instructions rather than a carpenter."
+  },
+  {
+    "id": "063",
+    "name": "Marco Pierre White",
+    "category": "Food & Drink",
+    "points": 4,
+    "summary": "British chef who became the youngest chef at the time to earn three Michelin stars, mentored Gordon Ramsay and later gave his stars back."
+  },
+  {
+    "id": "064",
+    "name": "Hayao Miyazaki",
+    "category": "Film & Television",
+    "points": 3,
+    "summary": "Japanese animator and Studio Ghibli co-founder whose films feature flying machines, enchanted forests and a large, remarkably cuddly forest spirit."
+  },
+  {
+    "id": "065",
+    "name": "Transformers (G1)",
+    "category": "Film & Television",
+    "points": 3,
+    "summary": "The original 1980s generation of robots that transformed into vehicles and other objects. Optimus Prime and Megatron made toy cupboards into battlegrounds."
+  },
+  {
+    "id": "066",
+    "name": "M.A.S.K.",
+    "category": "Film & Television",
+    "points": 5,
+    "summary": "An eighties cartoon and toy line about Matt Trakker's team, whose ordinary-looking vehicles transformed into extraordinary machines and whose helmets supplied special powers."
+  },
+  {
+    "id": "067",
+    "name": "ThunderCats",
+    "category": "Film & Television",
+    "points": 3,
+    "summary": "An eighties animated series about feline humanoids, led by Lion-O and armed with the Sword of Omens. Their rallying cry was rather difficult to deliver quietly."
+  },
+  {
+    "id": "068",
+    "name": "Secret of the Sword",
+    "category": "Film & Television",
+    "points": 5,
+    "summary": "The 1985 animated film that introduced She-Ra as He-Man's long-lost twin sister and linked the worlds of Eternia and Etheria."
+  },
+  {
+    "id": "069",
+    "name": "Top Cat",
+    "category": "Film & Television",
+    "points": 4,
+    "summary": "Hanna-Barbera cartoon about a smooth-talking yellow alley cat and his gang, forever trying to outwit Officer Dibble from their home in a New York alley."
+  },
+  {
+    "id": "070",
+    "name": "Donald Duck",
+    "category": "Film & Television",
+    "points": 1,
+    "summary": "Disney's sailor-suited duck with a distinctive voice, a spectacular temper and three nephews. Somehow manages to look formally dressed without trousers."
+  },
+  {
+    "id": "071",
+    "name": "Bill Watterson",
+    "category": "Arts & Literature",
+    "points": 4,
+    "summary": "The creator of Calvin and Hobbes, who retired his beloved comic strip in 1995 and resisted turning its philosophical tiger into a merchandising empire."
+  },
+  {
+    "id": "072",
+    "name": "Scott Adams",
+    "category": "Arts & Literature",
+    "points": 4,
+    "summary": "Creator of Dilbert, the comic strip that gave office workers a pointy-haired boss and a wonderfully bleak vocabulary for corporate absurdity."
+  },
+  {
+    "id": "073",
+    "name": "The Far Side",
+    "category": "Arts & Literature",
+    "points": 3,
+    "summary": "Gary Larson's single-panel comic strip, in which cows, scientists and assorted animals regularly reveal just how peculiar human behaviour looks from the outside."
+  },
+  {
+    "id": "074",
+    "name": "Broderbund",
+    "category": "Business & Technology",
+    "points": 5,
+    "summary": "American software publisher behind The Print Shop, Myst and the original Carmen Sandiego games. Its catalogue helped make the home computer an educational playground."
+  },
+  {
+    "id": "075",
+    "name": "Infogrames",
+    "category": "Business & Technology",
+    "points": 5,
+    "summary": "French video game company remembered for its armadillo logo, Alone in the Dark and its eventual adoption of the Atari name."
+  },
+  {
+    "id": "076",
+    "name": "Carmen Sandiego",
+    "category": "Business & Technology",
+    "points": 3,
+    "summary": "A globe-trotting fictional thief in a red coat and hat, whose educational computer games made tracking stolen landmarks a surprisingly effective geography lesson."
+  },
+  {
+    "id": "077",
+    "name": "Fu Manchu",
+    "category": "Arts & Literature",
+    "points": 4,
+    "summary": "Sax Rohmer's fictional criminal mastermind, a product of early twentieth-century racist Yellow Peril stereotypes. His name also became associated with a long, drooping moustache."
+  },
+  {
+    "id": "078",
+    "name": "The Saint",
+    "category": "Film & Television",
+    "points": 4,
+    "summary": "Simon Templar, the gentleman adventurer created by Leslie Charteris and famously played on television by Roger Moore before he became James Bond."
+  },
+  {
+    "id": "079",
+    "name": "Siew Mai",
+    "category": "Food & Drink",
+    "points": 2,
+    "summary": "An open-topped steamed dumpling, commonly filled with pork and prawns in Cantonese dim sum. A small bamboo basket rarely seems to contain enough of them."
+  },
+  {
+    "id": "080",
+    "name": "Compact Discs",
+    "category": "Science & Invention",
+    "points": 2,
+    "summary": "Shiny digital audio discs introduced commercially in the early eighties, promising pristine sound and a future in which music collections would require rather less shelf space."
+  },
+  {
+    "id": "081",
+    "name": "VHS",
+    "category": "Business & Technology",
+    "points": 2,
+    "summary": "The home videotape format that defeated Betamax in the market and made recording television possible. Returning a rented film without rewinding it was a minor social offence."
+  },
+  {
+    "id": "082",
+    "name": "Audio Cassettes",
+    "category": "Science & Invention",
+    "points": 2,
+    "summary": "Small magnetic tapes that made portable music and homemade mixtapes possible. A pencil was sometimes an essential accessory for repairing one's music collection."
+  },
+  {
+    "id": "083",
+    "name": "The Fax",
+    "category": "Science & Invention",
+    "points": 2,
+    "summary": "A machine that sends a copy of a paper document over a telephone line. For decades, the sound of office progress was a series of electronic shrieks."
+  },
+  {
+    "id": "084",
+    "name": "Telephone Booths",
+    "category": "Science & Invention",
+    "points": 2,
+    "summary": "Public enclosures containing telephones, once indispensable to travellers and famously convenient for a certain superhero in need of a costume change."
+  },
+  {
+    "id": "085",
+    "name": "Post Boxes",
+    "category": "Everyday Life",
+    "points": 1,
+    "summary": "Public receptacles for letters awaiting collection. In Britain they are often red; elsewhere their colours vary, but they all reward remembering the stamp."
+  },
+  {
+    "id": "086",
+    "name": "Bus Stops",
+    "category": "Everyday Life",
+    "points": 1,
+    "summary": "Designated roadside places to wait for public transport, where five minutes can feel like half an hour and three buses can seem to arrive at once."
+  },
+  {
+    "id": "087",
+    "name": "Ekiben",
+    "category": "Food & Drink",
+    "points": 5,
+    "summary": "Japanese railway station boxed meals, often featuring regional specialities and beautifully arranged ingredients. A train journey can become a culinary tour before it even departs."
+  },
+  {
+    "id": "088",
+    "name": "Wabi-sabi",
+    "category": "Religion & Philosophy",
+    "points": 5,
+    "summary": "A Japanese aesthetic that appreciates imperfection, impermanence and simplicity. A weathered bowl may be more beautiful than an immaculate new one."
+  },
+  {
+    "id": "089",
+    "name": "Bikini Atoll",
+    "category": "Geography",
+    "points": 4,
+    "summary": "A ring of islands in the Marshall Islands where the United States conducted nuclear tests after the Second World War. A famous two-piece swimsuit was named after it."
+  },
+  {
+    "id": "090",
+    "name": "Chester Nimitz",
+    "category": "Historical Figure",
+    "points": 5,
+    "summary": "American fleet admiral who commanded the Pacific Fleet during the Second World War. A class of nuclear-powered aircraft carriers later took his name."
+  },
+  {
+    "id": "091",
+    "name": "Lyndon Baines Johnson",
+    "category": "Historical Figure",
+    "points": 3,
+    "summary": "American president who succeeded John F. Kennedy, championed landmark civil rights legislation and the Great Society, and escalated US involvement in Vietnam."
+  },
+  {
+    "id": "092",
+    "name": "Don Rickles",
+    "category": "Film & Television",
+    "points": 4,
+    "summary": "American comedian nicknamed Mr. Warmth, famous for insult comedy and for supplying the voice of Mr. Potato Head in Toy Story."
+  },
+  {
+    "id": "093",
+    "name": "Richard Pryor",
+    "category": "Film & Television",
+    "points": 3,
+    "summary": "Influential American stand-up comedian and actor whose candid, often confrontational comedy explored race, personal misadventures and the contradictions of American life."
+  },
+  {
+    "id": "094",
+    "name": "Bill Hicks",
+    "category": "Film & Television",
+    "points": 4,
+    "summary": "American stand-up comedian whose sharp, uncompromising satire took aim at advertising, consumerism and the absurdities of modern life."
+  },
+  {
+    "id": "095",
+    "name": "Lenny Bruce",
+    "category": "Film & Television",
+    "points": 5,
+    "summary": "American comedian whose provocative routines and obscenity trials made him a landmark figure in debates about free expression in stand-up comedy."
+  },
+  {
+    "id": "096",
+    "name": "The New Yorker",
+    "category": "Arts & Literature",
+    "points": 3,
+    "summary": "American magazine founded in 1925, famous for long-form journalism, literary fiction, cartoons and a monocled gentleman on its inaugural cover."
+  },
+  {
+    "id": "097",
+    "name": "Time Out (London Magazine)",
+    "category": "Arts & Literature",
+    "points": 4,
+    "summary": "London listings magazine founded in 1968, helping readers decide which films, exhibitions, restaurants and concerts deserved their limited free time."
+  },
+  {
+    "id": "098",
+    "name": "National Geographic",
+    "category": "Arts & Literature",
+    "points": 2,
+    "summary": "Magazine famous for its yellow-bordered cover, extraordinary photography and journeys into remote corners of the planet. A childhood window onto the wider world."
+  },
+  {
+    "id": "099",
+    "name": "Modem",
+    "category": "Business & Technology",
+    "points": 3,
+    "summary": "A device that modulates and demodulates signals for communication. Its dial-up incarnation turned connecting to the internet into a memorable electronic concert."
+  },
+  {
+    "id": "100",
+    "name": "The World Wide Web",
+    "category": "Business & Technology",
+    "points": 2,
+    "summary": "Created by Tim Berners-Lee at CERN, this system of linked documents made the internet accessible through browsers and gave the world an enduring habit of opening too many tabs."
+  },
+  {
+    "id": "101",
+    "name": "Mahatma Gandhi",
+    "category": "Historical Figure",
+    "points": 2,
+    "summary": "Indian independence leader who championed nonviolent resistance, famously marched to the sea to make salt, and proved that a simple piece of cloth could become a political statement."
+  },
+  {
+    "id": "102",
+    "name": "Sukarno",
+    "category": "Historical Figure",
+    "points": 4,
+    "summary": "Indonesia's first president, a charismatic orator who helped lead his country to independence and hosted the Bandung Conference in 1955."
+  },
+  {
+    "id": "103",
+    "name": "Lim Chin Siong",
+    "category": "Historical Figure",
+    "points": 4,
+    "summary": "Singaporean trade union leader and charismatic anti-colonial politician, a founding member of the PAP who later helped establish Barisan Sosialis. His commanding speeches drew enormous crowds, but his political career was interrupted by years of detention."
+  },
+  {
+    "id": "104",
+    "name": "Kwame Nkrumah",
+    "category": "Historical Figure",
+    "points": 4,
+    "summary": "Ghana's first prime minister and later president, a leading advocate of African independence and Pan-African unity."
+  },
+  {
+    "id": "105",
+    "name": "Mikhail Gorbachev",
+    "category": "Historical Figure",
+    "points": 3,
+    "summary": "The last Soviet leader, associated with glasnost, perestroika and a birthmark that made him instantly recognisable in political cartoons."
+  },
+  {
+    "id": "106",
+    "name": "Mustafa Kemal Atatürk",
+    "category": "Historical Figure",
+    "points": 3,
+    "summary": "Founder of the Republic of Türkiye, whose sweeping reforms included replacing the Ottoman Turkish writing system with a Latin-based alphabet."
+  },
+  {
+    "id": "107",
+    "name": "Alexander Fleming",
+    "category": "Science & Invention",
+    "points": 3,
+    "summary": "Scottish bacteriologist whose discovery of penicillin began with a mouldy laboratory dish. An unusually productive example of not tidying up."
+  },
+  {
+    "id": "108",
+    "name": "Alan Turing",
+    "category": "Science & Invention",
+    "points": 4,
+    "summary": "British mathematician who helped break wartime codes, laid foundations for computer science and proposed a famous test of machine intelligence."
+  },
+  {
+    "id": "109",
+    "name": "Valentina Tereshkova",
+    "category": "Exploration",
+    "points": 3,
+    "summary": "Soviet cosmonaut and former textile worker who became the first woman in space in 1963. Her orbital call sign meant seagull."
+  },
+  {
+    "id": "110",
+    "name": "Hedy Lamarr",
+    "category": "Science & Invention",
+    "points": 4,
+    "summary": "Hollywood film star who co-invented a frequency-hopping communication system. Proof that glamorous screen appearances and engineering ingenuity are not mutually exclusive."
+  },
+  {
+    "id": "111",
+    "name": "Fall of the Berlin Wall",
+    "category": "Historical Event",
+    "points": 2,
+    "summary": "In November 1989, a barrier that had divided a city for decades was breached, and people celebrated by turning pieces of concrete into souvenirs."
+  },
+  {
+    "id": "112",
+    "name": "Bandung Conference",
+    "category": "Historical Event",
+    "points": 4,
+    "summary": "A 1955 gathering of Asian and African countries in Indonesia, associated with anti-colonial solidarity and the emergence of the Non-Aligned Movement."
+  },
+  {
+    "id": "113",
+    "name": "The Cuban Missile Crisis",
+    "category": "Historical Event",
+    "points": 3,
+    "summary": "A tense confrontation in 1962 between the United States and Soviet Union that brought the world frighteningly close to nuclear war."
+  },
+  {
+    "id": "114",
+    "name": "Suez Canal",
+    "category": "Geography",
+    "points": 2,
+    "summary": "The Egyptian waterway linking the Mediterranean and Red Seas, saving ships an exceptionally long detour around Africa."
+  },
+  {
+    "id": "115",
+    "name": "Mount Fuji",
+    "category": "Geography",
+    "points": 2,
+    "summary": "Japan's highest mountain, a near-symmetrical volcanic icon appearing in paintings, photographs and countless ambitious holiday itineraries."
+  },
+  {
+    "id": "116",
+    "name": "Édith Piaf",
+    "category": "Music",
+    "points": 3,
+    "summary": "French singer nicknamed the Little Sparrow, whose powerful voice made songs about love, loss and having no regrets internationally famous."
+  },
+  {
+    "id": "117",
+    "name": "Bob Marley",
+    "category": "Music",
+    "points": 2,
+    "summary": "Jamaican musician who brought reggae to a worldwide audience with songs about unity, freedom and refusing to worry too much."
+  },
+  {
+    "id": "118",
+    "name": "Ravi Shankar",
+    "category": "Music",
+    "points": 4,
+    "summary": "Indian sitar virtuoso who introduced many Western listeners to Hindustani classical music and famously collaborated with George Harrison."
+  },
+  {
+    "id": "119",
+    "name": "ABBA",
+    "category": "Music",
+    "points": 3,
+    "summary": "Swedish pop quartet that won Eurovision in 1974 and made dancing queens, romantic disasters and spectacular stage costumes internationally fashionable."
+  },
+  {
+    "id": "120",
+    "name": "Mr. Bean",
+    "category": "Film & Television",
+    "points": 2,
+    "summary": "An almost silent British comedy character whose adventures demonstrate how a simple trip to the shops can become a major logistical catastrophe."
+  },
+  {
+    "id": "121",
+    "name": "The Pink Panther",
+    "category": "Film & Television",
+    "points": 3,
+    "summary": "A franchise featuring a famously elusive diamond, a catastrophically clumsy French inspector and a cartoon feline with an unmistakable musical theme."
+  },
+  {
+    "id": "122",
+    "name": "Godzilla",
+    "category": "Film & Television",
+    "points": 3,
+    "summary": "A gigantic Japanese movie monster that emerged in 1954, turning city skylines into very expensive miniature sets."
+  },
+  {
+    "id": "123",
+    "name": "Agatha Christie",
+    "category": "Arts & Literature",
+    "points": 3,
+    "summary": "British mystery novelist who created Hercule Poirot and Miss Marple, making dinner parties, country houses and railway journeys seem considerably less reassuring."
+  },
+  {
+    "id": "124",
+    "name": "Tintin",
+    "category": "Arts & Literature",
+    "points": 4,
+    "summary": "A young Belgian reporter with a distinctive quiff, a white dog and a remarkable ability to travel the world without apparently filing many articles."
+  },
+  {
+    "id": "125",
+    "name": "Asterix",
+    "category": "Arts & Literature",
+    "points": 3,
+    "summary": "A diminutive Gaul whose village resists Roman occupation with the help of magic potion, a large friend and an inexhaustible supply of puns."
+  },
+  {
+    "id": "126",
+    "name": "Walkman",
+    "category": "Business & Technology",
+    "points": 2,
+    "summary": "Sony's portable cassette player that made listening to music a private activity, even while everyone else wondered why you were nodding your head."
+  },
+  {
+    "id": "127",
+    "name": "Floppy Disk",
+    "category": "Business & Technology",
+    "points": 3,
+    "summary": "A removable computer storage medium once capable of holding an entire school assignment. Its image survives as the save icon long after the hardware disappeared."
+  },
+  {
+    "id": "128",
+    "name": "Teletext",
+    "category": "Business & Technology",
+    "points": 4,
+    "summary": "A television information service that displayed news, weather and other pages in blocky coloured characters. Waiting for the right page was part of the experience."
+  },
+  {
+    "id": "129",
+    "name": "Commodore 64",
+    "category": "Business & Technology",
+    "points": 4,
+    "summary": "An enormously popular 1980s home computer with 64 kilobytes of memory, a distinctive sound chip and a seemingly endless supply of games."
+  },
+  {
+    "id": "130",
+    "name": "SCSI",
+    "category": "Business & Technology",
+    "points": 5,
+    "summary": "A computer peripheral interface whose acronym is pronounced like a description of something slightly unpleasant. Once beloved by workstation users with many disks and cables."
+  },
+  {
+    "id": "131",
+    "name": "Umbrella",
+    "category": "Everyday Life",
+    "points": 1,
+    "summary": "A portable roof that protects against rain and occasionally turns inside out to remind its owner who is really in charge."
+  },
+  {
+    "id": "132",
+    "name": "Typewriter",
+    "category": "Everyday Life",
+    "points": 2,
+    "summary": "A mechanical or electric writing machine with keys, a ribbon and a satisfying carriage return. Correcting a spelling mistake once required considerably more commitment."
+  },
+  {
+    "id": "133",
+    "name": "Rotary Telephone",
+    "category": "Everyday Life",
+    "points": 2,
+    "summary": "A telephone with a circular dial that made calling someone a small exercise in patience, especially when their number contained several zeroes."
+  },
+  {
+    "id": "134",
+    "name": "Elevator",
+    "category": "Everyday Life",
+    "points": 1,
+    "summary": "A machine that carries people between floors and creates a temporary social convention in which everyone suddenly finds the floor numbers fascinating."
+  },
+  {
+    "id": "135",
+    "name": "Rubik's Cube",
+    "category": "Everyday Life",
+    "points": 2,
+    "summary": "A colourful rotating puzzle invented by a Hungarian architect. Easily solved by some people and permanently rearranged into a state of despair by others."
+  },
+  {
+    "id": "136",
+    "name": "Kimchi",
+    "category": "Food & Drink",
+    "points": 2,
+    "summary": "A Korean staple of fermented vegetables, often cabbage or radish, seasoned with ingredients such as chilli and garlic. Not known for being shy about its presence."
+  },
+  {
+    "id": "137",
+    "name": "Fondue",
+    "category": "Food & Drink",
+    "points": 2,
+    "summary": "A Swiss-associated dish in which diners dip pieces of bread into melted cheese. A meal that turns the loss of a small piece of bread into a social incident."
+  },
+  {
+    "id": "138",
+    "name": "Baklava",
+    "category": "Food & Drink",
+    "points": 3,
+    "summary": "A rich pastry of layered filo, chopped nuts and syrup, enjoyed across the Middle East, Balkans and beyond. A small portion can make a surprisingly large impression."
+  },
+  {
+    "id": "139",
+    "name": "Kaya Toast",
+    "category": "Food & Drink",
+    "points": 3,
+    "summary": "A Singaporean and Malaysian breakfast favourite of toasted bread with coconut-and-egg jam, often accompanied by butter, soft-boiled eggs and coffee."
+  },
+  {
+    "id": "140",
+    "name": "Yerba Mate",
+    "category": "Food & Drink",
+    "points": 4,
+    "summary": "A South American infusion traditionally drunk through a metal straw from a shared gourd. An important social ritual as well as a source of caffeine."
+  },
+  {
+    "id": "141",
+    "name": "Penguin",
+    "category": "Nature",
+    "points": 1,
+    "summary": "A flightless bird with an exceptionally smart-looking black-and-white outfit, an ungainly walk and a much more impressive performance underwater."
+  },
+  {
+    "id": "142",
+    "name": "Platypus",
+    "category": "Nature",
+    "points": 2,
+    "summary": "An Australian mammal with a duck-like bill that lays eggs. Early European scientists found its appearance so improbable that some suspected a hoax."
+  },
+  {
+    "id": "143",
+    "name": "Baobab",
+    "category": "Nature",
+    "points": 3,
+    "summary": "A tree with a huge trunk and branches that can look like roots pointing skywards, often associated with the landscapes of Africa and Madagascar."
+  },
+  {
+    "id": "144",
+    "name": "Durian",
+    "category": "Nature",
+    "points": 2,
+    "summary": "A spiky Southeast Asian fruit with creamy flesh and a famously divisive aroma. Its admirers call it the king of fruits; some hotels prefer not to entertain royalty."
+  },
+  {
+    "id": "145",
+    "name": "Stoicism",
+    "category": "Religion & Philosophy",
+    "points": 4,
+    "summary": "An ancient philosophical tradition concerned with virtue, reason and distinguishing what is within our control from what is not. Particularly useful when the train is late."
+  },
+  {
+    "id": "146",
+    "name": "Occam's Razor",
+    "category": "Religion & Philosophy",
+    "points": 5,
+    "summary": "The principle that explanations should not multiply assumptions unnecessarily. Despite its name, it is of very little use in the bathroom."
+  },
+  {
+    "id": "147",
+    "name": "Inflation",
+    "category": "Economics & Finance",
+    "points": 3,
+    "summary": "A general rise in prices that reduces the purchasing power of money. The phenomenon by which an apparently familiar shopping basket becomes a financial surprise."
+  },
+  {
+    "id": "148",
+    "name": "Bretton Woods",
+    "category": "Economics & Finance",
+    "points": 4,
+    "summary": "The 1944 conference in New Hampshire that laid the foundations for the IMF, World Bank and a postwar international monetary system."
+  },
+  {
+    "id": "149",
+    "name": "Short Selling",
+    "category": "Economics & Finance",
+    "points": 4,
+    "summary": "The practice of selling a borrowed asset in the hope of buying it back more cheaply. A financial strategy in which being pessimistic can be profitable, provided one's timing is right."
+  },
+  {
+    "id": "150",
+    "name": "The Turing Test",
+    "category": "Science & Invention",
+    "points": 5,
+    "summary": "A proposed test of machine intelligence based on whether a human evaluator can distinguish a machine's conversational responses from a person's. An increasingly awkward question for modern chatrooms."
+  },
+  {
+    "id": "151",
+    "name": "Jaws",
+    "category": "Film & Television",
+    "points": 2,
+    "summary": "A seaside resort discovers that its biggest tourist attraction has rather too many teeth. Steven Spielberg made swimming feel like a questionable life choice."
+  },
+  {
+    "id": "152",
+    "name": "Star Wars (1977)",
+    "category": "Film & Television",
+    "points": 1,
+    "summary": "A farm boy, a princess, a smuggler and two argumentative robots take on a galactic empire. Family disagreements eventually become rather important."
+  },
+  {
+    "id": "153",
+    "name": "E.T. the Extra-Terrestrial",
+    "category": "Film & Television",
+    "points": 1,
+    "summary": "A lonely boy befriends a stranded alien who likes sweets, bicycles and making long-distance telephone calls."
+  },
+  {
+    "id": "154",
+    "name": "Jurassic Park",
+    "category": "Film & Television",
+    "points": 1,
+    "summary": "An island theme park brings dinosaurs back from extinction, only to discover that its safety procedures are somewhat less advanced than its genetics."
+  },
+  {
+    "id": "155",
+    "name": "Titanic",
+    "category": "Film & Television",
+    "points": 1,
+    "summary": "A grand ocean liner, an ill-fated maiden voyage and a romance between passengers from very different social classes. The iceberg is not a metaphor."
+  },
+  {
+    "id": "156",
+    "name": "Back to the Future",
+    "category": "Film & Television",
+    "points": 2,
+    "summary": "A teenager travels to 1955 in a modified DeLorean and accidentally interferes with his parents' romance. Getting home requires some very precise timing."
+  },
+  {
+    "id": "157",
+    "name": "Raiders of the Lost Ark",
+    "category": "Film & Television",
+    "points": 2,
+    "summary": "An archaeologist with a fedora, a whip and an intense dislike of snakes races the Nazis to a biblical relic."
+  },
+  {
+    "id": "158",
+    "name": "The Terminator",
+    "category": "Film & Television",
+    "points": 2,
+    "summary": "A relentless cyborg travels from the future to pursue a woman whose unborn son will become important to humanity. He is not known for lengthy farewell speeches."
+  },
+  {
+    "id": "159",
+    "name": "Alien",
+    "category": "Film & Television",
+    "points": 2,
+    "summary": "A commercial spaceship encounters an unwelcome passenger with an extremely unconventional life cycle. In space, even the company paperwork cannot save you."
+  },
+  {
+    "id": "160",
+    "name": "Die Hard",
+    "category": "Film & Television",
+    "points": 2,
+    "summary": "An off-duty policeman finds himself barefoot in a Los Angeles skyscraper during a Christmas party that goes spectacularly wrong."
+  },
+  {
+    "id": "161",
+    "name": "The Matrix",
+    "category": "Film & Television",
+    "points": 2,
+    "summary": "A computer hacker discovers that his everyday reality is a simulation. Sunglasses, impossible martial arts and a choice between two coloured pills follow."
+  },
+  {
+    "id": "162",
+    "name": "The Godfather",
+    "category": "Film & Television",
+    "points": 2,
+    "summary": "A powerful New York crime family struggles with succession, loyalty and revenge. Declining certain business proposals can be a rather delicate matter."
+  },
+  {
+    "id": "163",
+    "name": "Rocky",
+    "category": "Film & Television",
+    "points": 2,
+    "summary": "An underdog Philadelphia boxer gets an unexpected shot at the heavyweight championship. His training routine makes a staircase internationally famous."
+  },
+  {
+    "id": "164",
+    "name": "Ghostbusters",
+    "category": "Film & Television",
+    "points": 2,
+    "summary": "A team of eccentric scientists starts a business removing supernatural nuisances from New York. Their biggest problem is an exceptionally large marshmallow man."
+  },
+  {
+    "id": "165",
+    "name": "The Lion King",
+    "category": "Film & Television",
+    "points": 1,
+    "summary": "A young lion prince flees his kingdom after a family tragedy, adopts a carefree lifestyle and eventually returns to challenge his uncle."
+  },
+  {
+    "id": "166",
+    "name": "Toy Story",
+    "category": "Film & Television",
+    "points": 1,
+    "summary": "A cowboy doll feels threatened when a space ranger arrives in his owner's bedroom. The toys have a considerably more complicated social life than their owner suspects."
+  },
+  {
+    "id": "167",
+    "name": "Pulp Fiction",
+    "category": "Film & Television",
+    "points": 3,
+    "summary": "Quentin Tarantino's nonlinear crime film connects hitmen, a boxer, a mysterious briefcase and a memorable discussion about European hamburgers."
+  },
+  {
+    "id": "168",
+    "name": "Forrest Gump",
+    "category": "Film & Television",
+    "points": 2,
+    "summary": "An unassuming Alabama man finds himself present at numerous milestones in American history. He runs a great deal and has strong associations with chocolates."
+  },
+  {
+    "id": "169",
+    "name": "The Wizard of Oz",
+    "category": "Film & Television",
+    "points": 2,
+    "summary": "A Kansas girl follows a yellow road with a scarecrow, a tin man and a cowardly lion, hoping to find her way home."
+  },
+  {
+    "id": "170",
+    "name": "Casablanca",
+    "category": "Film & Television",
+    "points": 3,
+    "summary": "A nightclub owner in wartime Morocco must choose between personal happiness and a greater cause when an old flame returns with her husband."
+  },
+  {
+    "id": "171",
+    "name": "Alfred Hitchcock",
+    "category": "Film & Television",
+    "points": 3,
+    "summary": "British director nicknamed the Master of Suspense, known for his dry wit, brief appearances in his own films and making innocent everyday activities feel sinister."
+  },
+  {
+    "id": "172",
+    "name": "Psycho",
+    "category": "Film & Television",
+    "points": 2,
+    "summary": "A woman stops at a remote motel run by an unusually devoted son. Alfred Hitchcock permanently changes the atmosphere of an ordinary shower."
+  },
+  {
+    "id": "173",
+    "name": "The Birds",
+    "category": "Film & Television",
+    "points": 2,
+    "summary": "A California coastal town faces increasingly inexplicable attacks from its feathered residents. Birdwatching becomes a rather less relaxing hobby."
+  },
+  {
+    "id": "174",
+    "name": "Rear Window",
+    "category": "Film & Television",
+    "points": 3,
+    "summary": "A photographer confined to his apartment watches his neighbours through binoculars and begins to suspect that something terrible has happened across the courtyard."
+  },
+  {
+    "id": "175",
+    "name": "Audition",
+    "category": "Film & Television",
+    "points": 4,
+    "summary": "A 1999 Japanese horror film by Takashi Miike in which a widower uses a fake casting call to find a new partner. What begins as a quiet romance takes a profoundly unsettling turn."
+  },
+  {
+    "id": "176",
+    "name": "North by Northwest",
+    "category": "Film & Television",
+    "points": 4,
+    "summary": "A case of mistaken identity sends Cary Grant across America, pursued by spies and eventually an inconveniently low-flying crop-duster."
+  },
+  {
+    "id": "177",
+    "name": "Federico Fellini",
+    "category": "Film & Television",
+    "points": 4,
+    "summary": "Italian filmmaker whose extravagant, dreamlike films explore memory, celebrity and spectacle. His surname became an adjective for the gloriously surreal."
+  },
+  {
+    "id": "178",
+    "name": "La Dolce Vita",
+    "category": "Film & Television",
+    "points": 4,
+    "summary": "A journalist wanders through Rome's glittering nightlife in Fellini's portrait of celebrity and disillusionment. A famous fountain becomes an unusually glamorous bathing spot."
+  },
+  {
+    "id": "179",
+    "name": "Alejandro Jodorowsky",
+    "category": "Film & Television",
+    "points": 5,
+    "summary": "Chilean-French filmmaker associated with surreal cult cinema, mystical imagery and a famously unrealised adaptation of Dune. Conventional storytelling is not his principal concern."
+  },
+  {
+    "id": "180",
+    "name": "The Holy Mountain",
+    "category": "Film & Television",
+    "points": 5,
+    "summary": "A surreal 1973 film by Alejandro Jodorowsky in which spiritual seekers pursue enlightenment amid extravagant symbolism and deliberately bizarre imagery."
+  },
+  {
+    "id": "181",
+    "name": "Stanley Kubrick",
+    "category": "Film & Television",
+    "points": 4,
+    "summary": "Meticulous filmmaker whose work ranges from space travel to psychological horror and Cold War satire. His attention to detail was legendary."
+  },
+  {
+    "id": "182",
+    "name": "2001: A Space Odyssey",
+    "category": "Film & Television",
+    "points": 3,
+    "summary": "A mysterious black monolith, a journey towards Jupiter and a computer named HAL form the centre of Kubrick's famously enigmatic science-fiction epic."
+  },
+  {
+    "id": "183",
+    "name": "A Clockwork Orange",
+    "category": "Film & Television",
+    "points": 4,
+    "summary": "Kubrick's disturbing adaptation of Anthony Burgess's novel about a violent young man, free will and an experimental attempt to impose good behaviour."
+  },
+  {
+    "id": "184",
+    "name": "Dr. Strangelove",
+    "category": "Film & Television",
+    "points": 4,
+    "summary": "A black comedy about nuclear brinkmanship, bureaucratic absurdity and the alarming possibility that nobody in charge is quite in control."
+  },
+  {
+    "id": "185",
+    "name": "The Shining",
+    "category": "Film & Television",
+    "points": 2,
+    "summary": "A writer takes a winter caretaking job at an isolated hotel with his family. The establishment turns out to have rather more history than its brochure suggests."
+  },
+  {
+    "id": "186",
+    "name": "Yokai Daisenso",
+    "category": "Film & Television",
+    "points": 5,
+    "summary": "Also known as The Great Yokai War, Takashi Miike’s 2005 fantasy follows a young boy who joins forces with supernatural beings from Japanese folklore. A rather unusual way to spend the school holidays."
+  },
+  {
+    "id": "187",
+    "name": "Rashomon",
+    "category": "Film & Television",
+    "points": 4,
+    "summary": "Kurosawa's film presents conflicting accounts of the same incident, leaving viewers to consider how unreliable human testimony can be."
+  },
+  {
+    "id": "188",
+    "name": "Cinema Paradiso",
+    "category": "Film & Television",
+    "points": 4,
+    "summary": "An Italian filmmaker remembers his childhood friendship with a village cinema projectionist and the magic of discovering movies on the big screen."
+  },
+  {
+    "id": "189",
+    "name": "The Bicycle Thief",
+    "category": "Film & Television",
+    "points": 4,
+    "summary": "In postwar Rome, a father and son search for a stolen bicycle that is essential to the father's new job. A landmark of Italian neorealism."
+  },
+  {
+    "id": "190",
+    "name": "Metropolis",
+    "category": "Film & Television",
+    "points": 4,
+    "summary": "Fritz Lang's silent science-fiction epic depicts a divided futuristic city and an iconic female robot. Its visual influence far outlasted the silent era."
+  },
+  {
+    "id": "191",
+    "name": "The Cabinet of Dr. Caligari",
+    "category": "Film & Television",
+    "points": 5,
+    "summary": "A German silent horror film featuring a sinister showman, a sleepwalker and wildly distorted painted scenery. Straight lines are in remarkably short supply."
+  },
+  {
+    "id": "192",
+    "name": "The Seventh Seal",
+    "category": "Film & Television",
+    "points": 4,
+    "summary": "Ingmar Bergman's medieval knight returns from the Crusades and challenges Death to a game of chess. The stakes are rather higher than a tournament trophy."
+  },
+  {
+    "id": "193",
+    "name": "The 400 Blows",
+    "category": "Film & Television",
+    "points": 5,
+    "summary": "François Truffaut's French New Wave debut follows a misunderstood Parisian boy whose troubles at home and school lead him towards the sea."
+  },
+  {
+    "id": "194",
+    "name": "Takashi Miike",
+    "category": "Film & Television",
+    "points": 5,
+    "summary": "A prolific Japanese filmmaker whose work ranges from unsettling horror to family fantasy and eccentric crime films. Attempting to predict the tone of his next film is a dangerous pastime."
+  },
+  {
+    "id": "195",
+    "name": "Enter the Dragon",
+    "category": "Film & Television",
+    "points": 2,
+    "summary": "Bruce Lee stars as a martial artist investigating a mysterious island tournament. The film helped make kung fu cinema a worldwide phenomenon."
+  },
+  {
+    "id": "196",
+    "name": "Police Story (1985)",
+    "category": "Film & Television",
+    "points": 4,
+    "summary": "Jackie Chan plays a Hong Kong policeman whose attempts to protect a witness lead to spectacular stunts, broken glass and very little respect for shopping mall fixtures."
+  },
+  {
+    "id": "197",
+    "name": "The Killer (1989)",
+    "category": "Film & Television",
+    "points": 5,
+    "summary": "John Woo's Hong Kong crime drama follows a remorseful assassin trying to help a singer he accidentally blinded. Loyalty, honour and stylised action dominate proceedings."
+  },
+  {
+    "id": "198",
+    "name": "Mad Max",
+    "category": "Film & Television",
+    "points": 3,
+    "summary": "An Australian road-action film starring Mel Gibson as a policeman in a society sliding towards collapse. Its sequels made the wasteland a cinematic institution."
+  },
+  {
+    "id": "199",
+    "name": "The Gods Must Be Crazy",
+    "category": "Film & Television",
+    "points": 3,
+    "summary": "A comedy in which a discarded Coca-Cola bottle disrupts a San community's life, setting off a series of misunderstandings in southern Africa."
+  },
+  {
+    "id": "200",
+    "name": "The Sound of Music",
+    "category": "Film & Television",
+    "points": 2,
+    "summary": "A young woman becomes governess to seven children in Austria, introduces them to singing and falls in love with their widowed father as political danger approaches."
+  },
+  {
+    "id": "201",
+    "name": "Wilhelm Röntgen",
+    "category": "Science & Invention",
+    "points": 4,
+    "summary": "In 1895 this German physicist discovered X-rays, revealing the bones inside a living hand and making medical photography considerably more revealing."
+  },
+  {
+    "id": "202",
+    "name": "Aspirin",
+    "category": "Science & Invention",
+    "points": 2,
+    "summary": "Marketed under its famous name in 1899, this pain-relieving medicine became a household staple for headaches and a variety of other ailments."
+  },
+  {
+    "id": "203",
+    "name": "George Eastman",
+    "category": "Business & Technology",
+    "points": 4,
+    "summary": "The American entrepreneur who introduced the Kodak camera in 1888 and made photography accessible to amateurs. Customers pressed the button; his company did the rest."
+  },
+  {
+    "id": "204",
+    "name": "Eiffel Tower",
+    "category": "Geography",
+    "points": 1,
+    "summary": "Built for the 1889 Paris exposition, this iron landmark was initially disliked by some artists and is now practically compulsory in photographs of the French capital."
+  },
+  {
+    "id": "205",
+    "name": "Statue of Liberty",
+    "category": "Geography",
+    "points": 1,
+    "summary": "Unveiled in New York Harbor in 1886, this gift from France holds a torch and wears a crown with seven rays. An unusually large welcoming committee."
+  },
+  {
+    "id": "206",
+    "name": "Jack the Ripper",
+    "category": "Historical Figure",
+    "points": 3,
+    "summary": "The unidentified murderer associated with London's Whitechapel district in 1888, whose identity has generated more theories than convincing answers."
+  },
+  {
+    "id": "207",
+    "name": "Oscar Wilde",
+    "category": "Arts & Literature",
+    "points": 3,
+    "summary": "Irish wit and playwright whose 1895 comedy The Importance of Being Earnest made mistaken identities and cucumber sandwiches into high art."
+  },
+  {
+    "id": "208",
+    "name": "The Picture of Dorian Gray",
+    "category": "Arts & Literature",
+    "points": 4,
+    "summary": "An 1890 novel about a handsome young man whose portrait bears the consequences of his conduct while he remains mysteriously youthful."
+  },
+  {
+    "id": "209",
+    "name": "Sherlock Holmes",
+    "category": "Arts & Literature",
+    "points": 1,
+    "summary": "The fictional detective introduced in 1887, known for deduction, a Baker Street address and a companion named Watson."
+  },
+  {
+    "id": "210",
+    "name": "Dracula",
+    "category": "Arts & Literature",
+    "points": 2,
+    "summary": "Bram Stoker's 1897 novel introduced a Transylvanian count with unusual sleeping arrangements, an aversion to daylight and a rather restrictive liquid diet."
+  },
+  {
+    "id": "211",
+    "name": "The War of the Worlds",
+    "category": "Arts & Literature",
+    "points": 3,
+    "summary": "H. G. Wells's 1898 novel imagines Martians invading England, only to encounter a problem that human civilisation has long learned to live with."
+  },
+  {
+    "id": "212",
+    "name": "The Time Machine",
+    "category": "Arts & Literature",
+    "points": 3,
+    "summary": "An 1895 H. G. Wells novel in which an inventor visits the distant future and encounters the Eloi and Morlocks. A rather ambitious use of a weekend."
+  },
+  {
+    "id": "213",
+    "name": "Claude Monet",
+    "category": "Arts",
+    "points": 3,
+    "summary": "French Impressionist painter who produced his Rouen Cathedral series in the 1890s, demonstrating how dramatically the same building changes with the light."
+  },
+  {
+    "id": "214",
+    "name": "The Starry Night",
+    "category": "Arts",
+    "points": 2,
+    "summary": "Vincent van Gogh's 1889 painting of a swirling night sky over a village, with a tall cypress in the foreground."
+  },
+  {
+    "id": "215",
+    "name": "The Scream",
+    "category": "Arts",
+    "points": 2,
+    "summary": "Edvard Munch's 1893 image of a distressed figure beneath a vivid sky. An enduring visual shorthand for discovering one's inbox on Monday morning."
+  },
+  {
+    "id": "216",
+    "name": "The Nutcracker",
+    "category": "Music",
+    "points": 2,
+    "summary": "Tchaikovsky's 1892 ballet involving a Christmas gift, a mouse king and a realm of sweets. An exceptionally elaborate evening for a wooden toy."
+  },
+  {
+    "id": "217",
+    "name": "The Moulin Rouge",
+    "category": "Geography",
+    "points": 3,
+    "summary": "Parisian cabaret opened in 1889, famous for its red windmill and exuberant can-can dancing."
+  },
+  {
+    "id": "218",
+    "name": "The Lumière Brothers",
+    "category": "Film & Television",
+    "points": 4,
+    "summary": "French pioneers who presented a programme of projected motion pictures to a paying Paris audience in 1895. Going to the pictures was never quite the same again."
+  },
+  {
+    "id": "219",
+    "name": "The First Modern Olympics",
+    "category": "Historical Event",
+    "points": 3,
+    "summary": "Held in Athens in 1896, this revival of an ancient sporting festival brought international competitors together in Greece."
+  },
+  {
+    "id": "220",
+    "name": "The Dreyfus Affair",
+    "category": "Historical Event",
+    "points": 5,
+    "summary": "A scandal beginning in 1894 when a French Jewish army officer was wrongfully convicted of treason, dividing France and inspiring Émile Zola's famous public accusation."
+  },
+  {
+    "id": "221",
+    "name": "The Boxer Rebellion",
+    "category": "Historical Event",
+    "points": 4,
+    "summary": "An anti-foreign uprising in China that began in 1899 and culminated in international military intervention the following year."
+  },
+  {
+    "id": "222",
+    "name": "The Fashoda Incident",
+    "category": "Historical Event",
+    "points": 5,
+    "summary": "An 1898 diplomatic confrontation between Britain and France over competing imperial ambitions in what is now South Sudan."
+  },
+  {
+    "id": "223",
+    "name": "The Diesel Engine",
+    "category": "Science & Invention",
+    "points": 3,
+    "summary": "Rudolf Diesel developed this compression-ignition engine in the 1890s. Its fuel ignites through the heat of compressed air rather than a spark plug."
+  },
+  {
+    "id": "224",
+    "name": "The Safety Bicycle",
+    "category": "Science & Invention",
+    "points": 4,
+    "summary": "Popularised in the 1880s, this two-wheeled design with similarly sized wheels and chain drive made cycling considerably less precarious than the penny-farthing."
+  },
+  {
+    "id": "225",
+    "name": "The Zipper",
+    "category": "Everyday Life",
+    "points": 2,
+    "summary": "An early version of this fastening device was patented in 1893 by Whitcomb Judson. Later improvements made it a convenient alternative to a long row of buttons."
+  },
+  {
+    "id": "226",
+    "name": "Modest Mouse",
+    "category": "Music",
+    "points": 4,
+    "summary": "American indie rock band whose 2004 hit Float On brought their distinctive blend of anxious lyrics and surprisingly buoyant music to a much wider audience."
+  },
+  {
+    "id": "227",
+    "name": "The Postal Service",
+    "category": "Music",
+    "points": 5,
+    "summary": "An electronic indie-pop collaboration between Ben Gibbard and Jimmy Tamborello, known for the 2003 album Give Up and for exchanging recordings by mail."
+  },
+  {
+    "id": "228",
+    "name": "Gorillaz",
+    "category": "Music",
+    "points": 3,
+    "summary": "A virtual band whose 2001 debut introduced animated musicians and a catchy single named after Clint Eastwood."
+  },
+  {
+    "id": "229",
+    "name": "Amy Winehouse",
+    "category": "Music",
+    "points": 2,
+    "summary": "British singer whose 2006 album Back to Black combined soul influences, distinctive vocals and a towering beehive hairstyle."
+  },
+  {
+    "id": "230",
+    "name": "Daft Punk",
+    "category": "Music",
+    "points": 3,
+    "summary": "French electronic duo whose 2001 album Discovery helped make their futuristic sound internationally famous. Their helmets rather simplified the problem of celebrity haircuts."
+  },
+  {
+    "id": "231",
+    "name": "Spirited Away",
+    "category": "Film & Television",
+    "points": 3,
+    "summary": "Hayao Miyazaki's 2001 animated film about a girl working in a supernatural bathhouse after her parents undergo an unfortunate transformation involving pigs."
+  },
+  {
+    "id": "232",
+    "name": "Amélie",
+    "category": "Film & Television",
+    "points": 3,
+    "summary": "A 2001 French film about a shy Parisian waitress who secretly improves other people's lives, with a travelling garden gnome among her more inventive schemes."
+  },
+  {
+    "id": "233",
+    "name": "Crouching Tiger, Hidden Dragon",
+    "category": "Film & Television",
+    "points": 3,
+    "summary": "Ang Lee's 2000 martial arts film about a stolen sword, forbidden love and characters who treat the laws of gravity as polite suggestions."
+  },
+  {
+    "id": "234",
+    "name": "The Lord of the Rings (Film Trilogy)",
+    "category": "Film & Television",
+    "points": 1,
+    "summary": "Three epic films released between 2001 and 2003, in which an unlikely fellowship attempts to dispose of a particularly troublesome piece of jewellery."
+  },
+  {
+    "id": "235",
+    "name": "Borat",
+    "category": "Film & Television",
+    "points": 3,
+    "summary": "A fictional Kazakh television reporter whose 2006 mockumentary uses an outrageous persona to expose the prejudices and absurdities of the people he encounters."
+  },
+  {
+    "id": "236",
+    "name": "The Office (UK)",
+    "category": "Film & Television",
+    "points": 3,
+    "summary": "A 2001 British mockumentary comedy about a paper company in Slough, featuring a manager whose attempts at popularity are considerably less successful than he imagines."
+  },
+  {
+    "id": "237",
+    "name": "YouTube",
+    "category": "Business & Technology",
+    "points": 1,
+    "summary": "Launched in 2005, this video-sharing website made it possible for almost anyone to broadcast their talents, tutorials or questionable experiments to the world."
+  },
+  {
+    "id": "238",
+    "name": "Wikipedia",
+    "category": "Business & Technology",
+    "points": 1,
+    "summary": "An online encyclopedia launched in 2001, written collaboratively by volunteers and frequently consulted by people who were supposed to be doing something else."
+  },
+  {
+    "id": "239",
+    "name": "iPod",
+    "category": "Business & Technology",
+    "points": 2,
+    "summary": "Apple's portable music player launched in 2001, promising a substantial music collection in one's pocket and making the click wheel instantly recognisable."
+  },
+  {
+    "id": "240",
+    "name": "iPhone",
+    "category": "Business & Technology",
+    "points": 1,
+    "summary": "Introduced by Apple in 2007, this touchscreen device combined a mobile phone, music player and internet communicator, helping redefine the smartphone."
+  },
+  {
+    "id": "241",
+    "name": "Nintendo Wii",
+    "category": "Business & Technology",
+    "points": 2,
+    "summary": "A 2006 games console that persuaded families to bowl, play tennis and swing imaginary golf clubs in their living rooms."
+  },
+  {
+    "id": "242",
+    "name": "USB Flash Drive",
+    "category": "Business & Technology",
+    "points": 2,
+    "summary": "A pocket-sized storage device that became commercially available around 2000, replacing many floppy disks and making it easy to carry files almost anywhere."
+  },
+  {
+    "id": "243",
+    "name": "Bitcoin",
+    "category": "Economics & Finance",
+    "points": 2,
+    "summary": "A decentralised digital currency launched in 2009 under the name Satoshi Nakamoto. Its early users had no shortage of opportunities to regret spending it."
+  },
+  {
+    "id": "244",
+    "name": "The Euro",
+    "category": "Economics & Finance",
+    "points": 2,
+    "summary": "The currency whose banknotes and coins entered circulation in 2002, allowing travellers across much of Europe to stop collecting unfamiliar small change."
+  },
+  {
+    "id": "245",
+    "name": "The Global Financial Crisis",
+    "category": "Historical Event",
+    "points": 3,
+    "summary": "A worldwide financial upheaval that intensified in 2008, exposing the dangers of complex mortgage-related investments and excessive leverage."
+  },
+  {
+    "id": "246",
+    "name": "Lehman Brothers",
+    "category": "Economics & Finance",
+    "points": 4,
+    "summary": "An American investment bank whose bankruptcy in September 2008 became a defining symbol of the global financial crisis."
+  },
+  {
+    "id": "247",
+    "name": "The Human Genome Project",
+    "category": "Science & Invention",
+    "points": 4,
+    "summary": "An international scientific effort declared complete in 2003, producing a reference sequence of human DNA and revealing an extraordinary amount of biological fine print."
+  },
+  {
+    "id": "248",
+    "name": "The Large Hadron Collider",
+    "category": "Science & Invention",
+    "points": 4,
+    "summary": "A giant particle accelerator near Geneva that first circulated beams in 2008, allowing scientists to investigate matter by colliding particles at enormous energies."
+  },
+  {
+    "id": "249",
+    "name": "Beijing Olympics (2008)",
+    "category": "Historical Event",
+    "points": 2,
+    "summary": "A summer sporting festival remembered for its spectacular opening ceremony, the Bird's Nest stadium and remarkable performances by Usain Bolt and Michael Phelps."
+  },
+  {
+    "id": "250",
+    "name": "The Burj Khalifa",
+    "category": "Geography",
+    "points": 3,
+    "summary": "Opened in Dubai in 2010, this skyscraper rises 828 metres into the sky. A very ambitious solution to the problem of finding a room with a view."
+  }
+]

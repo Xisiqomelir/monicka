@@ -1,0 +1,357 @@
+{
+  "schema_version": 1,
+  "pack_id": "002",
+  "title": "Core Pack 002",
+  "cards": [
+    {
+      "id": "051",
+      "name": "Charles de Gaulle",
+      "category": "Historical Figure",
+      "points": 3,
+      "summary": "French general who led Free France during the Second World War and later founded the Fifth Republic. A towering figure in French politics, in both senses of the word."
+    },
+    {
+      "id": "052",
+      "name": "Winston Churchill",
+      "category": "Historical Figure",
+      "points": 2,
+      "summary": "British wartime prime minister remembered for his speeches, cigars and bulldog-like determination. He won a Nobel Prize for Literature, not for his diplomacy."
+    },
+    {
+      "id": "053",
+      "name": "Joseph Stalin",
+      "category": "Historical Figure",
+      "points": 2,
+      "summary": "Soviet dictator who succeeded Lenin, oversaw forced collectivisation and brutal purges, and led the Soviet Union during the Second World War."
+    },
+    {
+      "id": "054",
+      "name": "Adolf Hitler",
+      "category": "Historical Figure",
+      "points": 1,
+      "summary": "Nazi dictator of Germany whose aggressive expansion precipitated the Second World War in Europe and whose regime perpetrated the Holocaust."
+    },
+    {
+      "id": "055",
+      "name": "Benito Mussolini",
+      "category": "Historical Figure",
+      "points": 3,
+      "summary": "Italian fascist dictator known as Il Duce, whose regime allied itself with Nazi Germany during the Second World War."
+    },
+    {
+      "id": "056",
+      "name": "The Showa Emperor",
+      "category": "Historical Figure",
+      "points": 4,
+      "summary": "Also known as Hirohito, this Japanese emperor reigned from 1926 to 1989, spanning imperial expansion, wartime defeat and an extraordinary postwar economic transformation."
+    },
+    {
+      "id": "057",
+      "name": "Thailand",
+      "category": "Geography",
+      "points": 1,
+      "summary": "Southeast Asian kingdom formerly known as Siam, famous for its Buddhist temples, tropical cuisine and a capital whose ceremonial name is exceptionally long."
+    },
+    {
+      "id": "058",
+      "name": "Canada",
+      "category": "Geography",
+      "points": 1,
+      "summary": "The vast country north of the United States, associated with maple syrup, ice hockey, two official languages and a particularly recognisable red-and-white flag."
+    },
+    {
+      "id": "059",
+      "name": "Japan",
+      "category": "Geography",
+      "points": 1,
+      "summary": "An island nation associated with bullet trains, sushi, cherry blossoms and a remarkable talent for making electronic devices smaller."
+    },
+    {
+      "id": "060",
+      "name": "Ireland",
+      "category": "Geography",
+      "points": 1,
+      "summary": "The Emerald Isle, associated with shamrocks, literary giants, Guinness and an unusually successful history in the Eurovision Song Contest."
+    },
+    {
+      "id": "061",
+      "name": "Bulgaria",
+      "category": "Geography",
+      "points": 3,
+      "summary": "A Balkan country on the Black Sea, renowned for rose oil, yoghurt and a long association with the Cyrillic alphabet."
+    },
+    {
+      "id": "062",
+      "name": "Sweden",
+      "category": "Geography",
+      "points": 1,
+      "summary": "Scandinavian country that gave the world ABBA, Volvo, the Nobel Prizes and furniture that comes with instructions rather than a carpenter."
+    },
+    {
+      "id": "063",
+      "name": "Marco Pierre White",
+      "category": "Food & Drink",
+      "points": 4,
+      "summary": "British chef who became the youngest chef at the time to earn three Michelin stars, mentored Gordon Ramsay and later gave his stars back."
+    },
+    {
+      "id": "064",
+      "name": "Hayao Miyazaki",
+      "category": "Film & Television",
+      "points": 3,
+      "summary": "Japanese animator and Studio Ghibli co-founder whose films feature flying machines, enchanted forests and a large, remarkably cuddly forest spirit."
+    },
+    {
+      "id": "065",
+      "name": "Transformers (G1)",
+      "category": "Film & Television",
+      "points": 3,
+      "summary": "The original 1980s generation of robots that transformed into vehicles and other objects. Optimus Prime and Megatron made toy cupboards into battlegrounds."
+    },
+    {
+      "id": "066",
+      "name": "M.A.S.K.",
+      "category": "Film & Television",
+      "points": 5,
+      "summary": "An eighties cartoon and toy line about Matt Trakker's team, whose ordinary-looking vehicles transformed into extraordinary machines and whose helmets supplied special powers."
+    },
+    {
+      "id": "067",
+      "name": "ThunderCats",
+      "category": "Film & Television",
+      "points": 3,
+      "summary": "An eighties animated series about feline humanoids, led by Lion-O and armed with the Sword of Omens. Their rallying cry was rather difficult to deliver quietly."
+    },
+    {
+      "id": "068",
+      "name": "Secret of the Sword",
+      "category": "Film & Television",
+      "points": 5,
+      "summary": "The 1985 animated film that introduced She-Ra as He-Man's long-lost twin sister and linked the worlds of Eternia and Etheria."
+    },
+    {
+      "id": "069",
+      "name": "Top Cat",
+      "category": "Film & Television",
+      "points": 4,
+      "summary": "Hanna-Barbera cartoon about a smooth-talking yellow alley cat and his gang, forever trying to outwit Officer Dibble from their home in a New York alley."
+    },
+    {
+      "id": "070",
+      "name": "Donald Duck",
+      "category": "Film & Television",
+      "points": 1,
+      "summary": "Disney's sailor-suited duck with a distinctive voice, a spectacular temper and three nephews. Somehow manages to look formally dressed without trousers."
+    },
+    {
+      "id": "071",
+      "name": "Bill Watterson",
+      "category": "Arts & Literature",
+      "points": 4,
+      "summary": "The creator of Calvin and Hobbes, who retired his beloved comic strip in 1995 and resisted turning its philosophical tiger into a merchandising empire."
+    },
+    {
+      "id": "072",
+      "name": "Scott Adams",
+      "category": "Arts & Literature",
+      "points": 4,
+      "summary": "Creator of Dilbert, the comic strip that gave office workers a pointy-haired boss and a wonderfully bleak vocabulary for corporate absurdity."
+    },
+    {
+      "id": "073",
+      "name": "The Far Side",
+      "category": "Arts & Literature",
+      "points": 3,
+      "summary": "Gary Larson's single-panel comic strip, in which cows, scientists and assorted animals regularly reveal just how peculiar human behaviour looks from the outside."
+    },
+    {
+      "id": "074",
+      "name": "Broderbund",
+      "category": "Business & Technology",
+      "points": 5,
+      "summary": "American software publisher behind The Print Shop, Myst and the original Carmen Sandiego games. Its catalogue helped make the home computer an educational playground."
+    },
+    {
+      "id": "075",
+      "name": "Infogrames",
+      "category": "Business & Technology",
+      "points": 5,
+      "summary": "French video game company remembered for its armadillo logo, Alone in the Dark and its eventual adoption of the Atari name."
+    },
+    {
+      "id": "076",
+      "name": "Carmen Sandiego",
+      "category": "Business & Technology",
+      "points": 3,
+      "summary": "A globe-trotting fictional thief in a red coat and hat, whose educational computer games made tracking stolen landmarks a surprisingly effective geography lesson."
+    },
+    {
+      "id": "077",
+      "name": "Fu Manchu",
+      "category": "Arts & Literature",
+      "points": 4,
+      "summary": "Sax Rohmer's fictional criminal mastermind, a product of early twentieth-century racist Yellow Peril stereotypes. His name also became associated with a long, drooping moustache."
+    },
+    {
+      "id": "078",
+      "name": "The Saint",
+      "category": "Film & Television",
+      "points": 4,
+      "summary": "Simon Templar, the gentleman adventurer created by Leslie Charteris and famously played on television by Roger Moore before he became James Bond."
+    },
+    {
+      "id": "079",
+      "name": "Siew Mai",
+      "category": "Food & Drink",
+      "points": 2,
+      "summary": "An open-topped steamed dumpling, commonly filled with pork and prawns in Cantonese dim sum. A small bamboo basket rarely seems to contain enough of them."
+    },
+    {
+      "id": "080",
+      "name": "Compact Discs",
+      "category": "Science & Invention",
+      "points": 2,
+      "summary": "Shiny digital audio discs introduced commercially in the early eighties, promising pristine sound and a future in which music collections would require rather less shelf space."
+    },
+    {
+      "id": "081",
+      "name": "VHS",
+      "category": "Business & Technology",
+      "points": 2,
+      "summary": "The home videotape format that defeated Betamax in the market and made recording television possible. Returning a rented film without rewinding it was a minor social offence."
+    },
+    {
+      "id": "082",
+      "name": "Audio Cassettes",
+      "category": "Science & Invention",
+      "points": 2,
+      "summary": "Small magnetic tapes that made portable music and homemade mixtapes possible. A pencil was sometimes an essential accessory for repairing one's music collection."
+    },
+    {
+      "id": "083",
+      "name": "The Fax",
+      "category": "Science & Invention",
+      "points": 2,
+      "summary": "A machine that sends a copy of a paper document over a telephone line. For decades, the sound of office progress was a series of electronic shrieks."
+    },
+    {
+      "id": "084",
+      "name": "Telephone Booths",
+      "category": "Science & Invention",
+      "points": 2,
+      "summary": "Public enclosures containing telephones, once indispensable to travellers and famously convenient for a certain superhero in need of a costume change."
+    },
+    {
+      "id": "085",
+      "name": "Post Boxes",
+      "category": "Everyday Life",
+      "points": 1,
+      "summary": "Public receptacles for letters awaiting collection. In Britain they are often red; elsewhere their colours vary, but they all reward remembering the stamp."
+    },
+    {
+      "id": "086",
+      "name": "Bus Stops",
+      "category": "Everyday Life",
+      "points": 1,
+      "summary": "Designated roadside places to wait for public transport, where five minutes can feel like half an hour and three buses can seem to arrive at once."
+    },
+    {
+      "id": "087",
+      "name": "Ekiben",
+      "category": "Food & Drink",
+      "points": 5,
+      "summary": "Japanese railway station boxed meals, often featuring regional specialities and beautifully arranged ingredients. A train journey can become a culinary tour before it even departs."
+    },
+    {
+      "id": "088",
+      "name": "Wabi-sabi",
+      "category": "Religion & Philosophy",
+      "points": 5,
+      "summary": "A Japanese aesthetic that appreciates imperfection, impermanence and simplicity. A weathered bowl may be more beautiful than an immaculate new one."
+    },
+    {
+      "id": "089",
+      "name": "Bikini Atoll",
+      "category": "Geography",
+      "points": 4,
+      "summary": "A ring of islands in the Marshall Islands where the United States conducted nuclear tests after the Second World War. A famous two-piece swimsuit was named after it."
+    },
+    {
+      "id": "090",
+      "name": "Chester Nimitz",
+      "category": "Historical Figure",
+      "points": 5,
+      "summary": "American fleet admiral who commanded the Pacific Fleet during the Second World War. A class of nuclear-powered aircraft carriers later took his name."
+    },
+    {
+      "id": "091",
+      "name": "Lyndon Baines Johnson",
+      "category": "Historical Figure",
+      "points": 3,
+      "summary": "American president who succeeded John F. Kennedy, championed landmark civil rights legislation and the Great Society, and escalated US involvement in Vietnam."
+    },
+    {
+      "id": "092",
+      "name": "Don Rickles",
+      "category": "Film & Television",
+      "points": 4,
+      "summary": "American comedian nicknamed Mr. Warmth, famous for insult comedy and for supplying the voice of Mr. Potato Head in Toy Story."
+    },
+    {
+      "id": "093",
+      "name": "Richard Pryor",
+      "category": "Film & Television",
+      "points": 3,
+      "summary": "Influential American stand-up comedian and actor whose candid, often confrontational comedy explored race, personal misadventures and the contradictions of American life."
+    },
+    {
+      "id": "094",
+      "name": "Bill Hicks",
+      "category": "Film & Television",
+      "points": 4,
+      "summary": "American stand-up comedian whose sharp, uncompromising satire took aim at advertising, consumerism and the absurdities of modern life."
+    },
+    {
+      "id": "095",
+      "name": "Lenny Bruce",
+      "category": "Film & Television",
+      "points": 5,
+      "summary": "American comedian whose provocative routines and obscenity trials made him a landmark figure in debates about free expression in stand-up comedy."
+    },
+    {
+      "id": "096",
+      "name": "The New Yorker",
+      "category": "Arts & Literature",
+      "points": 3,
+      "summary": "American magazine founded in 1925, famous for long-form journalism, literary fiction, cartoons and a monocled gentleman on its inaugural cover."
+    },
+    {
+      "id": "097",
+      "name": "Time Out (London Magazine)",
+      "category": "Arts & Literature",
+      "points": 4,
+      "summary": "London listings magazine founded in 1968, helping readers decide which films, exhibitions, restaurants and concerts deserved their limited free time."
+    },
+    {
+      "id": "098",
+      "name": "National Geographic",
+      "category": "Arts & Literature",
+      "points": 2,
+      "summary": "Magazine famous for its yellow-bordered cover, extraordinary photography and journeys into remote corners of the planet. A childhood window onto the wider world."
+    },
+    {
+      "id": "099",
+      "name": "Modem",
+      "category": "Business & Technology",
+      "points": 3,
+      "summary": "A device that modulates and demodulates signals for communication. Its dial-up incarnation turned connecting to the internet into a memorable electronic concert."
+    },
+    {
+      "id": "100",
+      "name": "The World Wide Web",
+      "category": "Business & Technology",
+      "points": 2,
+      "summary": "Created by Tim Berners-Lee at CERN, this system of linked documents made the internet accessible through browsers and gave the world an enduring habit of opening too many tabs."
+    }
+  ]
+}

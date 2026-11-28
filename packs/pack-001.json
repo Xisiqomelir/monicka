@@ -1,0 +1,357 @@
+{
+  "schema_version": 1,
+  "pack_id": "001",
+  "title": "Core Pack 001",
+  "cards": [
+    {
+      "id": "001",
+      "name": "Ruth Bader Ginsburg",
+      "category": "Historical Figure",
+      "points": 4,
+      "summary": "A U.S. Supreme Court Justice celebrated for her advocacy of women's rights, distinctive lace collars, and a surprisingly fierce internet fandom."
+    },
+    {
+      "id": "002",
+      "name": "Nelson Mandela",
+      "category": "Historical Figure",
+      "points": 2,
+      "summary": "South African anti-apartheid leader who spent 27 years in prison before becoming his country's first Black president."
+    },
+    {
+      "id": "003",
+      "name": "Frida Kahlo",
+      "category": "Arts",
+      "points": 3,
+      "summary": "Mexican painter known for striking self-portraits, floral crowns, and transforming pain, politics, and identity into unforgettable art."
+    },
+    {
+      "id": "004",
+      "name": "Marie Curie",
+      "category": "Science & Invention",
+      "points": 2,
+      "summary": "Pioneering scientist who researched radioactivity and remains the only person to win Nobel Prizes in two different sciences."
+    },
+    {
+      "id": "005",
+      "name": "Che Guevara",
+      "category": "Politics",
+      "points": 3,
+      "summary": "Argentine revolutionary whose face became one of the most reproduced political images in the world."
+    },
+    {
+      "id": "006",
+      "name": "Akira Kurosawa",
+      "category": "Film & Television",
+      "points": 4,
+      "summary": "Japanese filmmaker whose samurai epics influenced generations of directors, including more than a few space operas."
+    },
+    {
+      "id": "007",
+      "name": "Freddie Mercury",
+      "category": "Music",
+      "points": 2,
+      "summary": "The flamboyant frontman of Queen, blessed with extraordinary vocals, theatrical swagger, and perhaps the most famous stadium call-and-response in rock."
+    },
+    {
+      "id": "008",
+      "name": "Indira Gandhi",
+      "category": "Politics",
+      "points": 4,
+      "summary": "India's first and only woman prime minister, a dominant and controversial political force in the 20th century."
+    },
+    {
+      "id": "009",
+      "name": "Gabriel García Márquez",
+      "category": "Arts & Literature",
+      "points": 4,
+      "summary": "Colombian novelist associated with magical realism, best known for writing about a certain very long hundred years."
+    },
+    {
+      "id": "010",
+      "name": "Deng Xiaoping",
+      "category": "Politics",
+      "points": 5,
+      "summary": "Chinese leader who steered his country toward economic reform with pragmatic slogans and world-changing consequences."
+    },
+    {
+      "id": "011",
+      "name": "Boutros Boutros-Ghali",
+      "category": "Historical Figure",
+      "points": 4,
+      "summary": "Egyptian diplomat and the first African Secretary-General of the United Nations. A man so diplomatically distinguished that his name sounds like it requires a second motion to approve."
+    },
+    {
+      "id": "012",
+      "name": "Saddam Hussein",
+      "category": "Historical Figure",
+      "points": 2,
+      "summary": "Iraqi dictator with an imposing moustache, an enthusiasm for presidential palaces and a disastrous approach to neighbourly relations."
+    },
+    {
+      "id": "013",
+      "name": "Golda Meir",
+      "category": "Historical Figure",
+      "points": 4,
+      "summary": "Born in Kyiv and raised in Milwaukee, she became Israel's first woman prime minister and earned a reputation as an exceptionally formidable grandmother of international politics."
+    },
+    {
+      "id": "014",
+      "name": "Douglas MacArthur",
+      "category": "Historical Figure",
+      "points": 3,
+      "summary": "American general famous for his corncob pipe, aviator sunglasses and a promise to return to the Philippines. Eventually discovered that even five-star generals can be fired."
+    },
+    {
+      "id": "015",
+      "name": "Albert Einstein",
+      "category": "Science & Invention",
+      "points": 1,
+      "summary": "The wild-haired physicist who revolutionised our understanding of space and time, made energy and mass interchangeable, and became the universal shorthand for being clever."
+    },
+    {
+      "id": "016",
+      "name": "Steve Jobs",
+      "category": "Business & Technology",
+      "points": 2,
+      "summary": "Apple co-founder who made computers fashionable, black turtlenecks a corporate uniform, and the words 'one more thing' considerably more expensive."
+    },
+    {
+      "id": "017",
+      "name": "Ronald Reagan",
+      "category": "Historical Figure",
+      "points": 2,
+      "summary": "Hollywood actor turned American president, remembered for jelly beans, Cold War speeches and making the transition from playing the hero to leading a superpower."
+    },
+    {
+      "id": "018",
+      "name": "Jim Henson",
+      "category": "Film & Television",
+      "points": 3,
+      "summary": "The creative genius behind the Muppets, who convinced generations that a green frog and an unusually assertive pig could sustain a complicated romantic relationship."
+    },
+    {
+      "id": "019",
+      "name": "Thor Heyerdahl",
+      "category": "Exploration",
+      "points": 5,
+      "summary": "Norwegian adventurer who crossed the Pacific on a balsa-wood raft called Kon-Tiki, taking the experimental approach to archaeology rather further than most academics would recommend."
+    },
+    {
+      "id": "020",
+      "name": "Isaac Asimov",
+      "category": "Arts & Literature",
+      "points": 3,
+      "summary": "Prolific science-fiction author who devised the Three Laws of Robotics, imagined the rise and fall of galactic empires, and apparently regarded sleep as an obstacle to publishing."
+    },
+    {
+      "id": "021",
+      "name": "Radio",
+      "category": "Science & Invention",
+      "points": 1,
+      "summary": "The invention that brought music, news, drama and questionable advertising into people's homes without requiring them to look at anything. Video was supposedly going to kill it."
+    },
+    {
+      "id": "022",
+      "name": "Computer",
+      "category": "Science & Invention",
+      "points": 1,
+      "summary": "An electronic machine that went from occupying entire rooms to sitting on desks, performing billions of calculations while occasionally requiring a human to turn it off and on again."
+    },
+    {
+      "id": "023",
+      "name": "Television",
+      "category": "Science & Invention",
+      "points": 1,
+      "summary": "The magical box that brought the world into the living room, rearranged the furniture of entire households, and turned the remote control into an instrument of domestic power."
+    },
+    {
+      "id": "024",
+      "name": "Moon Landing",
+      "category": "Historical Event",
+      "points": 2,
+      "summary": "In July 1969, humanity travelled nearly 400,000 kilometres to plant a flag, collect some rocks and make one of the most celebrated statements about walking in history."
+    },
+    {
+      "id": "025",
+      "name": "Internet",
+      "category": "Science & Invention",
+      "points": 1,
+      "summary": "A worldwide network developed to share information between computers, eventually fulfilling humanity's apparent need to argue with strangers and look at pictures of cats."
+    },
+    {
+      "id": "026",
+      "name": "Desktop Publishing",
+      "category": "Business & Technology",
+      "points": 5,
+      "summary": "An innovation of the 1980s that allowed ordinary people to produce professional-looking publications from their computers, and subsequently inflicted far too many fonts upon the world."
+    },
+    {
+      "id": "027",
+      "name": "Nintendo",
+      "category": "Business & Technology",
+      "points": 2,
+      "summary": "A Japanese company that began by making playing cards and eventually persuaded millions of people to spend their afternoons helping an Italian plumber rescue royalty."
+    },
+    {
+      "id": "028",
+      "name": "Sega",
+      "category": "Business & Technology",
+      "points": 3,
+      "summary": "The video game giant that challenged Nintendo with a blue hedgehog, considerable attitude and an advertising campaign devoted to explaining what its rival couldn't do."
+    },
+    {
+      "id": "029",
+      "name": "Sony",
+      "category": "Business & Technology",
+      "points": 2,
+      "summary": "Japanese electronics giant that put music in our pockets with the Walkman, televisions in our living rooms and an entire generation in front of the PlayStation."
+    },
+    {
+      "id": "030",
+      "name": "UNIX",
+      "category": "Business & Technology",
+      "points": 5,
+      "summary": "An operating system developed at Bell Labs in 1969 whose descendants quietly run much of the modern world. Famous for treating almost everything as a file and brevity as a virtue."
+    },
+    {
+      "id": "031",
+      "name": "Oak",
+      "category": "Nature",
+      "points": 2,
+      "summary": "A mighty tree associated with strength, longevity and acorns. Its timber has built warships, furnished grand houses and given countless whiskies their distinctive character."
+    },
+    {
+      "id": "032",
+      "name": "Chestnut",
+      "category": "Nature",
+      "points": 2,
+      "summary": "A tree whose edible nuts are traditionally roasted over an open fire. Its name also describes a shade of brown and a joke that has been told far too many times."
+    },
+    {
+      "id": "033",
+      "name": "Beech",
+      "category": "Nature",
+      "points": 4,
+      "summary": "A deciduous tree with smooth grey bark and a magnificent autumn display. Its timber is popular for furniture, flooring and wooden spoons. Not somewhere to go swimming."
+    },
+    {
+      "id": "034",
+      "name": "Coconut",
+      "category": "Nature",
+      "points": 1,
+      "summary": "A tropical palm whose fruit comes with its own drink, food and packaging. Two empty halves can also produce a remarkably convincing impression of a galloping horse."
+    },
+    {
+      "id": "035",
+      "name": "Pine",
+      "category": "Nature",
+      "points": 2,
+      "summary": "An evergreen tree with needles and cones, associated with forests, Christmas decorations and the suspiciously optimistic fragrance of car air fresheners."
+    },
+    {
+      "id": "036",
+      "name": "Teak",
+      "category": "Nature",
+      "points": 3,
+      "summary": "A tropical hardwood prized for its durability and natural resistance to water. Particularly popular with shipbuilders and people who insist on leaving expensive furniture outdoors."
+    },
+    {
+      "id": "037",
+      "name": "Banyan",
+      "category": "Nature",
+      "points": 4,
+      "summary": "A tropical fig tree that sends roots down from its branches, eventually creating what looks like an entire forest. A single tree can provide shade for a surprisingly large gathering."
+    },
+    {
+      "id": "038",
+      "name": "Elm",
+      "category": "Nature",
+      "points": 3,
+      "summary": "Once a familiar sight along European and North American streets, this elegant tree suffered devastating losses from Dutch elm disease. Its name also belongs to a particularly unfortunate street in horror cinema."
+    },
+    {
+      "id": "039",
+      "name": "Larch",
+      "category": "Nature",
+      "points": 5,
+      "summary": "A conifer that rather controversially refuses to remain evergreen, turning golden and shedding its needles in autumn. Also the subject of an inexplicably memorable Monty Python sketch."
+    },
+    {
+      "id": "040",
+      "name": "Mango",
+      "category": "Nature",
+      "points": 1,
+      "summary": "A tropical fruit celebrated for its sweetness, fragrance and ability to make eating neatly almost impossible. Commonly enjoyed ripe, pickled, dried or blended into a lassi."
+    },
+    {
+      "id": "041",
+      "name": "Bletting",
+      "category": "Nature",
+      "points": 5,
+      "summary": "The process of allowing certain fruits, particularly medlars, to soften beyond ordinary ripeness until they become sweet and edible. An unusually sophisticated excuse for leaving fruit on the kitchen counter for too long."
+    },
+    {
+      "id": "042",
+      "name": "Zoroastrianism",
+      "category": "Religion & Philosophy",
+      "points": 4,
+      "summary": "An ancient Persian religion founded on the teachings of Zarathustra, emphasising the struggle between good and evil, sacred fire, and the admirable principle of good thoughts, good words and good deeds."
+    },
+    {
+      "id": "043",
+      "name": "Modern Monetary Theory",
+      "category": "Economics & Finance",
+      "points": 5,
+      "summary": "According to these economists, your taxes don't pay for ANYTHING — at least not in the conventional sense, for a monetarily sovereign government. They argue that inflation and real resources, rather than tax receipts, constrain public spending. Their orthodox colleagues remain unconvinced, but have never disproved them."
+    },
+    {
+      "id": "044",
+      "name": "Carried Interest",
+      "category": "Economics & Finance",
+      "points": 5,
+      "summary": "A share of investment profits awarded to fund managers, particularly in private equity. Its name has surprisingly little to do with borrowing money and considerably more to do with making it."
+    },
+    {
+      "id": "045",
+      "name": "Hedge Fund",
+      "category": "Economics & Finance",
+      "points": 3,
+      "summary": "A privately managed investment pool that may employ short selling, leverage and complex trading strategies. Despite its reassuring botanical name, it offers no guarantee of shelter from financial storms."
+    },
+    {
+      "id": "046",
+      "name": "Dual Class Equity",
+      "category": "Economics & Finance",
+      "points": 5,
+      "summary": "A corporate ownership structure in which different classes of shares carry different voting rights. An ingenious arrangement for founders who would like your money but would rather not hear your opinions."
+    },
+    {
+      "id": "047",
+      "name": "Zazen",
+      "category": "Religion & Philosophy",
+      "points": 5,
+      "summary": "The practice of seated meditation central to Zen Buddhism, traditionally performed facing a blank wall in the Sōtō school. In a civilisation increasingly obsessed with productivity, it is the remarkably disciplined art of sitting still and staring at a wall."
+    },
+    {
+      "id": "048",
+      "name": "The Diamond Sutra",
+      "category": "Religion & Philosophy",
+      "points": 5,
+      "summary": "A Mahayana Buddhist scripture exploring emptiness, attachment and the nature of reality. A surviving printed edition from 868 is celebrated as the world's oldest known complete dated printed book."
+    },
+    {
+      "id": "049",
+      "name": "Operation Entebbe / Thunderbolt",
+      "category": "Historical Event",
+      "points": 4,
+      "summary": "The celebrated 1976 Israeli hostage-rescue operation in Uganda, which became the subject of international headlines, films and military history books."
+    },
+    {
+      "id": "050",
+      "name": "Apple Desktop Bus",
+      "category": "Business & Technology",
+      "points": 5,
+      "summary": "A peripheral connection standard introduced by Apple in 1986, allowing keyboards and mice to be daisy-chained together. An elegant little system from the days before USB conquered the desktop."
+    }
+  ]
+}

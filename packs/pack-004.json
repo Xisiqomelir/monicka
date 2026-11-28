@@ -1,0 +1,357 @@
+{
+  "schema_version": 1,
+  "pack_id": "004",
+  "title": "Cinema Pack 004",
+  "cards": [
+    {
+      "id": "151",
+      "name": "Jaws",
+      "category": "Film & Television",
+      "points": 2,
+      "summary": "A seaside resort discovers that its biggest tourist attraction has rather too many teeth. Steven Spielberg made swimming feel like a questionable life choice."
+    },
+    {
+      "id": "152",
+      "name": "Star Wars (1977)",
+      "category": "Film & Television",
+      "points": 1,
+      "summary": "A farm boy, a princess, a smuggler and two argumentative robots take on a galactic empire. Family disagreements eventually become rather important."
+    },
+    {
+      "id": "153",
+      "name": "E.T. the Extra-Terrestrial",
+      "category": "Film & Television",
+      "points": 1,
+      "summary": "A lonely boy befriends a stranded alien who likes sweets, bicycles and making long-distance telephone calls."
+    },
+    {
+      "id": "154",
+      "name": "Jurassic Park",
+      "category": "Film & Television",
+      "points": 1,
+      "summary": "An island theme park brings dinosaurs back from extinction, only to discover that its safety procedures are somewhat less advanced than its genetics."
+    },
+    {
+      "id": "155",
+      "name": "Titanic",
+      "category": "Film & Television",
+      "points": 1,
+      "summary": "A grand ocean liner, an ill-fated maiden voyage and a romance between passengers from very different social classes. The iceberg is not a metaphor."
+    },
+    {
+      "id": "156",
+      "name": "Back to the Future",
+      "category": "Film & Television",
+      "points": 2,
+      "summary": "A teenager travels to 1955 in a modified DeLorean and accidentally interferes with his parents' romance. Getting home requires some very precise timing."
+    },
+    {
+      "id": "157",
+      "name": "Raiders of the Lost Ark",
+      "category": "Film & Television",
+      "points": 2,
+      "summary": "An archaeologist with a fedora, a whip and an intense dislike of snakes races the Nazis to a biblical relic."
+    },
+    {
+      "id": "158",
+      "name": "The Terminator",
+      "category": "Film & Television",
+      "points": 2,
+      "summary": "A relentless cyborg travels from the future to pursue a woman whose unborn son will become important to humanity. He is not known for lengthy farewell speeches."
+    },
+    {
+      "id": "159",
+      "name": "Alien",
+      "category": "Film & Television",
+      "points": 2,
+      "summary": "A commercial spaceship encounters an unwelcome passenger with an extremely unconventional life cycle. In space, even the company paperwork cannot save you."
+    },
+    {
+      "id": "160",
+      "name": "Die Hard",
+      "category": "Film & Television",
+      "points": 2,
+      "summary": "An off-duty policeman finds himself barefoot in a Los Angeles skyscraper during a Christmas party that goes spectacularly wrong."
+    },
+    {
+      "id": "161",
+      "name": "The Matrix",
+      "category": "Film & Television",
+      "points": 2,
+      "summary": "A computer hacker discovers that his everyday reality is a simulation. Sunglasses, impossible martial arts and a choice between two coloured pills follow."
+    },
+    {
+      "id": "162",
+      "name": "The Godfather",
+      "category": "Film & Television",
+      "points": 2,
+      "summary": "A powerful New York crime family struggles with succession, loyalty and revenge. Declining certain business proposals can be a rather delicate matter."
+    },
+    {
+      "id": "163",
+      "name": "Rocky",
+      "category": "Film & Television",
+      "points": 2,
+      "summary": "An underdog Philadelphia boxer gets an unexpected shot at the heavyweight championship. His training routine makes a staircase internationally famous."
+    },
+    {
+      "id": "164",
+      "name": "Ghostbusters",
+      "category": "Film & Television",
+      "points": 2,
+      "summary": "A team of eccentric scientists starts a business removing supernatural nuisances from New York. Their biggest problem is an exceptionally large marshmallow man."
+    },
+    {
+      "id": "165",
+      "name": "The Lion King",
+      "category": "Film & Television",
+      "points": 1,
+      "summary": "A young lion prince flees his kingdom after a family tragedy, adopts a carefree lifestyle and eventually returns to challenge his uncle."
+    },
+    {
+      "id": "166",
+      "name": "Toy Story",
+      "category": "Film & Television",
+      "points": 1,
+      "summary": "A cowboy doll feels threatened when a space ranger arrives in his owner's bedroom. The toys have a considerably more complicated social life than their owner suspects."
+    },
+    {
+      "id": "167",
+      "name": "Pulp Fiction",
+      "category": "Film & Television",
+      "points": 3,
+      "summary": "Quentin Tarantino's nonlinear crime film connects hitmen, a boxer, a mysterious briefcase and a memorable discussion about European hamburgers."
+    },
+    {
+      "id": "168",
+      "name": "Forrest Gump",
+      "category": "Film & Television",
+      "points": 2,
+      "summary": "An unassuming Alabama man finds himself present at numerous milestones in American history. He runs a great deal and has strong associations with chocolates."
+    },
+    {
+      "id": "169",
+      "name": "The Wizard of Oz",
+      "category": "Film & Television",
+      "points": 2,
+      "summary": "A Kansas girl follows a yellow road with a scarecrow, a tin man and a cowardly lion, hoping to find her way home."
+    },
+    {
+      "id": "170",
+      "name": "Casablanca",
+      "category": "Film & Television",
+      "points": 3,
+      "summary": "A nightclub owner in wartime Morocco must choose between personal happiness and a greater cause when an old flame returns with her husband."
+    },
+    {
+      "id": "171",
+      "name": "Alfred Hitchcock",
+      "category": "Film & Television",
+      "points": 3,
+      "summary": "British director nicknamed the Master of Suspense, known for his dry wit, brief appearances in his own films and making innocent everyday activities feel sinister."
+    },
+    {
+      "id": "172",
+      "name": "Psycho",
+      "category": "Film & Television",
+      "points": 2,
+      "summary": "A woman stops at a remote motel run by an unusually devoted son. Alfred Hitchcock permanently changes the atmosphere of an ordinary shower."
+    },
+    {
+      "id": "173",
+      "name": "The Birds",
+      "category": "Film & Television",
+      "points": 2,
+      "summary": "A California coastal town faces increasingly inexplicable attacks from its feathered residents. Birdwatching becomes a rather less relaxing hobby."
+    },
+    {
+      "id": "174",
+      "name": "Rear Window",
+      "category": "Film & Television",
+      "points": 3,
+      "summary": "A photographer confined to his apartment watches his neighbours through binoculars and begins to suspect that something terrible has happened across the courtyard."
+    },
+    {
+      "id": "175",
+      "name": "Audition",
+      "category": "Film & Television",
+      "points": 4,
+      "summary": "A 1999 Japanese horror film by Takashi Miike in which a widower uses a fake casting call to find a new partner. What begins as a quiet romance takes a profoundly unsettling turn."
+    },
+    {
+      "id": "176",
+      "name": "North by Northwest",
+      "category": "Film & Television",
+      "points": 4,
+      "summary": "A case of mistaken identity sends Cary Grant across America, pursued by spies and eventually an inconveniently low-flying crop-duster."
+    },
+    {
+      "id": "177",
+      "name": "Federico Fellini",
+      "category": "Film & Television",
+      "points": 4,
+      "summary": "Italian filmmaker whose extravagant, dreamlike films explore memory, celebrity and spectacle. His surname became an adjective for the gloriously surreal."
+    },
+    {
+      "id": "178",
+      "name": "La Dolce Vita",
+      "category": "Film & Television",
+      "points": 4,
+      "summary": "A journalist wanders through Rome's glittering nightlife in Fellini's portrait of celebrity and disillusionment. A famous fountain becomes an unusually glamorous bathing spot."
+    },
+    {
+      "id": "179",
+      "name": "Alejandro Jodorowsky",
+      "category": "Film & Television",
+      "points": 5,
+      "summary": "Chilean-French filmmaker associated with surreal cult cinema, mystical imagery and a famously unrealised adaptation of Dune. Conventional storytelling is not his principal concern."
+    },
+    {
+      "id": "180",
+      "name": "The Holy Mountain",
+      "category": "Film & Television",
+      "points": 5,
+      "summary": "A surreal 1973 film by Alejandro Jodorowsky in which spiritual seekers pursue enlightenment amid extravagant symbolism and deliberately bizarre imagery."
+    },
+    {
+      "id": "181",
+      "name": "Stanley Kubrick",
+      "category": "Film & Television",
+      "points": 4,
+      "summary": "Meticulous filmmaker whose work ranges from space travel to psychological horror and Cold War satire. His attention to detail was legendary."
+    },
+    {
+      "id": "182",
+      "name": "2001: A Space Odyssey",
+      "category": "Film & Television",
+      "points": 3,
+      "summary": "A mysterious black monolith, a journey towards Jupiter and a computer named HAL form the centre of Kubrick's famously enigmatic science-fiction epic."
+    },
+    {
+      "id": "183",
+      "name": "A Clockwork Orange",
+      "category": "Film & Television",
+      "points": 4,
+      "summary": "Kubrick's disturbing adaptation of Anthony Burgess's novel about a violent young man, free will and an experimental attempt to impose good behaviour."
+    },
+    {
+      "id": "184",
+      "name": "Dr. Strangelove",
+      "category": "Film & Television",
+      "points": 4,
+      "summary": "A black comedy about nuclear brinkmanship, bureaucratic absurdity and the alarming possibility that nobody in charge is quite in control."
+    },
+    {
+      "id": "185",
+      "name": "The Shining",
+      "category": "Film & Television",
+      "points": 2,
+      "summary": "A writer takes a winter caretaking job at an isolated hotel with his family. The establishment turns out to have rather more history than its brochure suggests."
+    },
+    {
+      "id": "186",
+      "name": "Yokai Daisenso",
+      "category": "Film & Television",
+      "points": 5,
+      "summary": "Also known as The Great Yokai War, Takashi Miike’s 2005 fantasy follows a young boy who joins forces with supernatural beings from Japanese folklore. A rather unusual way to spend the school holidays."
+    },
+    {
+      "id": "187",
+      "name": "Rashomon",
+      "category": "Film & Television",
+      "points": 4,
+      "summary": "Kurosawa's film presents conflicting accounts of the same incident, leaving viewers to consider how unreliable human testimony can be."
+    },
+    {
+      "id": "188",
+      "name": "Cinema Paradiso",
+      "category": "Film & Television",
+      "points": 4,
+      "summary": "An Italian filmmaker remembers his childhood friendship with a village cinema projectionist and the magic of discovering movies on the big screen."
+    },
+    {
+      "id": "189",
+      "name": "The Bicycle Thief",
+      "category": "Film & Television",
+      "points": 4,
+      "summary": "In postwar Rome, a father and son search for a stolen bicycle that is essential to the father's new job. A landmark of Italian neorealism."
+    },
+    {
+      "id": "190",
+      "name": "Metropolis",
+      "category": "Film & Television",
+      "points": 4,
+      "summary": "Fritz Lang's silent science-fiction epic depicts a divided futuristic city and an iconic female robot. Its visual influence far outlasted the silent era."
+    },
+    {
+      "id": "191",
+      "name": "The Cabinet of Dr. Caligari",
+      "category": "Film & Television",
+      "points": 5,
+      "summary": "A German silent horror film featuring a sinister showman, a sleepwalker and wildly distorted painted scenery. Straight lines are in remarkably short supply."
+    },
+    {
+      "id": "192",
+      "name": "The Seventh Seal",
+      "category": "Film & Television",
+      "points": 4,
+      "summary": "Ingmar Bergman's medieval knight returns from the Crusades and challenges Death to a game of chess. The stakes are rather higher than a tournament trophy."
+    },
+    {
+      "id": "193",
+      "name": "The 400 Blows",
+      "category": "Film & Television",
+      "points": 5,
+      "summary": "François Truffaut's French New Wave debut follows a misunderstood Parisian boy whose troubles at home and school lead him towards the sea."
+    },
+    {
+      "id": "194",
+      "name": "Takashi Miike",
+      "category": "Film & Television",
+      "points": 5,
+      "summary": "A prolific Japanese filmmaker whose work ranges from unsettling horror to family fantasy and eccentric crime films. Attempting to predict the tone of his next film is a dangerous pastime."
+    },
+    {
+      "id": "195",
+      "name": "Enter the Dragon",
+      "category": "Film & Television",
+      "points": 2,
+      "summary": "Bruce Lee stars as a martial artist investigating a mysterious island tournament. The film helped make kung fu cinema a worldwide phenomenon."
+    },
+    {
+      "id": "196",
+      "name": "Police Story (1985)",
+      "category": "Film & Television",
+      "points": 4,
+      "summary": "Jackie Chan plays a Hong Kong policeman whose attempts to protect a witness lead to spectacular stunts, broken glass and very little respect for shopping mall fixtures."
+    },
+    {
+      "id": "197",
+      "name": "The Killer (1989)",
+      "category": "Film & Television",
+      "points": 5,
+      "summary": "John Woo's Hong Kong crime drama follows a remorseful assassin trying to help a singer he accidentally blinded. Loyalty, honour and stylised action dominate proceedings."
+    },
+    {
+      "id": "198",
+      "name": "Mad Max",
+      "category": "Film & Television",
+      "points": 3,
+      "summary": "An Australian road-action film starring Mel Gibson as a policeman in a society sliding towards collapse. Its sequels made the wasteland a cinematic institution."
+    },
+    {
+      "id": "199",
+      "name": "The Gods Must Be Crazy",
+      "category": "Film & Television",
+      "points": 3,
+      "summary": "A comedy in which a discarded Coca-Cola bottle disrupts a San community's life, setting off a series of misunderstandings in southern Africa."
+    },
+    {
+      "id": "200",
+      "name": "The Sound of Music",
+      "category": "Film & Television",
+      "points": 2,
+      "summary": "A young woman becomes governess to seven children in Austria, introduces them to singing and falls in love with their widowed father as political danger approaches."
+    }
+  ]
+}

@@ -1,0 +1,357 @@
+{
+  "schema_version": 1,
+  "pack_id": "003",
+  "title": "Core Pack 003",
+  "cards": [
+    {
+      "id": "101",
+      "name": "Mahatma Gandhi",
+      "category": "Historical Figure",
+      "points": 2,
+      "summary": "Indian independence leader who championed nonviolent resistance, famously marched to the sea to make salt, and proved that a simple piece of cloth could become a political statement."
+    },
+    {
+      "id": "102",
+      "name": "Sukarno",
+      "category": "Historical Figure",
+      "points": 4,
+      "summary": "Indonesia's first president, a charismatic orator who helped lead his country to independence and hosted the Bandung Conference in 1955."
+    },
+    {
+      "id": "103",
+      "name": "Lim Chin Siong",
+      "category": "Historical Figure",
+      "points": 4,
+      "summary": "Singaporean trade union leader and charismatic anti-colonial politician, a founding member of the PAP who later helped establish Barisan Sosialis. His commanding speeches drew enormous crowds, but his political career was interrupted by years of detention."
+    },
+    {
+      "id": "104",
+      "name": "Kwame Nkrumah",
+      "category": "Historical Figure",
+      "points": 4,
+      "summary": "Ghana's first prime minister and later president, a leading advocate of African independence and Pan-African unity."
+    },
+    {
+      "id": "105",
+      "name": "Mikhail Gorbachev",
+      "category": "Historical Figure",
+      "points": 3,
+      "summary": "The last Soviet leader, associated with glasnost, perestroika and a birthmark that made him instantly recognisable in political cartoons."
+    },
+    {
+      "id": "106",
+      "name": "Mustafa Kemal Atatürk",
+      "category": "Historical Figure",
+      "points": 3,
+      "summary": "Founder of the Republic of Türkiye, whose sweeping reforms included replacing the Ottoman Turkish writing system with a Latin-based alphabet."
+    },
+    {
+      "id": "107",
+      "name": "Alexander Fleming",
+      "category": "Science & Invention",
+      "points": 3,
+      "summary": "Scottish bacteriologist whose discovery of penicillin began with a mouldy laboratory dish. An unusually productive example of not tidying up."
+    },
+    {
+      "id": "108",
+      "name": "Alan Turing",
+      "category": "Science & Invention",
+      "points": 4,
+      "summary": "British mathematician who helped break wartime codes, laid foundations for computer science and proposed a famous test of machine intelligence."
+    },
+    {
+      "id": "109",
+      "name": "Valentina Tereshkova",
+      "category": "Exploration",
+      "points": 3,
+      "summary": "Soviet cosmonaut and former textile worker who became the first woman in space in 1963. Her orbital call sign meant seagull."
+    },
+    {
+      "id": "110",
+      "name": "Hedy Lamarr",
+      "category": "Science & Invention",
+      "points": 4,
+      "summary": "Hollywood film star who co-invented a frequency-hopping communication system. Proof that glamorous screen appearances and engineering ingenuity are not mutually exclusive."
+    },
+    {
+      "id": "111",
+      "name": "Fall of the Berlin Wall",
+      "category": "Historical Event",
+      "points": 2,
+      "summary": "In November 1989, a barrier that had divided a city for decades was breached, and people celebrated by turning pieces of concrete into souvenirs."
+    },
+    {
+      "id": "112",
+      "name": "Bandung Conference",
+      "category": "Historical Event",
+      "points": 4,
+      "summary": "A 1955 gathering of Asian and African countries in Indonesia, associated with anti-colonial solidarity and the emergence of the Non-Aligned Movement."
+    },
+    {
+      "id": "113",
+      "name": "The Cuban Missile Crisis",
+      "category": "Historical Event",
+      "points": 3,
+      "summary": "A tense confrontation in 1962 between the United States and Soviet Union that brought the world frighteningly close to nuclear war."
+    },
+    {
+      "id": "114",
+      "name": "Suez Canal",
+      "category": "Geography",
+      "points": 2,
+      "summary": "The Egyptian waterway linking the Mediterranean and Red Seas, saving ships an exceptionally long detour around Africa."
+    },
+    {
+      "id": "115",
+      "name": "Mount Fuji",
+      "category": "Geography",
+      "points": 2,
+      "summary": "Japan's highest mountain, a near-symmetrical volcanic icon appearing in paintings, photographs and countless ambitious holiday itineraries."
+    },
+    {
+      "id": "116",
+      "name": "Édith Piaf",
+      "category": "Music",
+      "points": 3,
+      "summary": "French singer nicknamed the Little Sparrow, whose powerful voice made songs about love, loss and having no regrets internationally famous."
+    },
+    {
+      "id": "117",
+      "name": "Bob Marley",
+      "category": "Music",
+      "points": 2,
+      "summary": "Jamaican musician who brought reggae to a worldwide audience with songs about unity, freedom and refusing to worry too much."
+    },
+    {
+      "id": "118",
+      "name": "Ravi Shankar",
+      "category": "Music",
+      "points": 4,
+      "summary": "Indian sitar virtuoso who introduced many Western listeners to Hindustani classical music and famously collaborated with George Harrison."
+    },
+    {
+      "id": "119",
+      "name": "ABBA",
+      "category": "Music",
+      "points": 3,
+      "summary": "Swedish pop quartet that won Eurovision in 1974 and made dancing queens, romantic disasters and spectacular stage costumes internationally fashionable."
+    },
+    {
+      "id": "120",
+      "name": "Mr. Bean",
+      "category": "Film & Television",
+      "points": 2,
+      "summary": "An almost silent British comedy character whose adventures demonstrate how a simple trip to the shops can become a major logistical catastrophe."
+    },
+    {
+      "id": "121",
+      "name": "The Pink Panther",
+      "category": "Film & Television",
+      "points": 3,
+      "summary": "A franchise featuring a famously elusive diamond, a catastrophically clumsy French inspector and a cartoon feline with an unmistakable musical theme."
+    },
+    {
+      "id": "122",
+      "name": "Godzilla",
+      "category": "Film & Television",
+      "points": 3,
+      "summary": "A gigantic Japanese movie monster that emerged in 1954, turning city skylines into very expensive miniature sets."
+    },
+    {
+      "id": "123",
+      "name": "Agatha Christie",
+      "category": "Arts & Literature",
+      "points": 3,
+      "summary": "British mystery novelist who created Hercule Poirot and Miss Marple, making dinner parties, country houses and railway journeys seem considerably less reassuring."
+    },
+    {
+      "id": "124",
+      "name": "Tintin",
+      "category": "Arts & Literature",
+      "points": 4,
+      "summary": "A young Belgian reporter with a distinctive quiff, a white dog and a remarkable ability to travel the world without apparently filing many articles."
+    },
+    {
+      "id": "125",
+      "name": "Asterix",
+      "category": "Arts & Literature",
+      "points": 3,
+      "summary": "A diminutive Gaul whose village resists Roman occupation with the help of magic potion, a large friend and an inexhaustible supply of puns."
+    },
+    {
+      "id": "126",
+      "name": "Walkman",
+      "category": "Business & Technology",
+      "points": 2,
+      "summary": "Sony's portable cassette player that made listening to music a private activity, even while everyone else wondered why you were nodding your head."
+    },
+    {
+      "id": "127",
+      "name": "Floppy Disk",
+      "category": "Business & Technology",
+      "points": 3,
+      "summary": "A removable computer storage medium once capable of holding an entire school assignment. Its image survives as the save icon long after the hardware disappeared."
+    },
+    {
+      "id": "128",
+      "name": "Teletext",
+      "category": "Business & Technology",
+      "points": 4,
+      "summary": "A television information service that displayed news, weather and other pages in blocky coloured characters. Waiting for the right page was part of the experience."
+    },
+    {
+      "id": "129",
+      "name": "Commodore 64",
+      "category": "Business & Technology",
+      "points": 4,
+      "summary": "An enormously popular 1980s home computer with 64 kilobytes of memory, a distinctive sound chip and a seemingly endless supply of games."
+    },
+    {
+      "id": "130",
+      "name": "SCSI",
+      "category": "Business & Technology",
+      "points": 5,
+      "summary": "A computer peripheral interface whose acronym is pronounced like a description of something slightly unpleasant. Once beloved by workstation users with many disks and cables."
+    },
+    {
+      "id": "131",
+      "name": "Umbrella",
+      "category": "Everyday Life",
+      "points": 1,
+      "summary": "A portable roof that protects against rain and occasionally turns inside out to remind its owner who is really in charge."
+    },
+    {
+      "id": "132",
+      "name": "Typewriter",
+      "category": "Everyday Life",
+      "points": 2,
+      "summary": "A mechanical or electric writing machine with keys, a ribbon and a satisfying carriage return. Correcting a spelling mistake once required considerably more commitment."
+    },
+    {
+      "id": "133",
+      "name": "Rotary Telephone",
+      "category": "Everyday Life",
+      "points": 2,
+      "summary": "A telephone with a circular dial that made calling someone a small exercise in patience, especially when their number contained several zeroes."
+    },
+    {
+      "id": "134",
+      "name": "Elevator",
+      "category": "Everyday Life",
+      "points": 1,
+      "summary": "A machine that carries people between floors and creates a temporary social convention in which everyone suddenly finds the floor numbers fascinating."
+    },
+    {
+      "id": "135",
+      "name": "Rubik's Cube",
+      "category": "Everyday Life",
+      "points": 2,
+      "summary": "A colourful rotating puzzle invented by a Hungarian architect. Easily solved by some people and permanently rearranged into a state of despair by others."
+    },
+    {
+      "id": "136",
+      "name": "Kimchi",
+      "category": "Food & Drink",
+      "points": 2,
+      "summary": "A Korean staple of fermented vegetables, often cabbage or radish, seasoned with ingredients such as chilli and garlic. Not known for being shy about its presence."
+    },
+    {
+      "id": "137",
+      "name": "Fondue",
+      "category": "Food & Drink",
+      "points": 2,
+      "summary": "A Swiss-associated dish in which diners dip pieces of bread into melted cheese. A meal that turns the loss of a small piece of bread into a social incident."
+    },
+    {
+      "id": "138",
+      "name": "Baklava",
+      "category": "Food & Drink",
+      "points": 3,
+      "summary": "A rich pastry of layered filo, chopped nuts and syrup, enjoyed across the Middle East, Balkans and beyond. A small portion can make a surprisingly large impression."
+    },
+    {
+      "id": "139",
+      "name": "Kaya Toast",
+      "category": "Food & Drink",
+      "points": 3,
+      "summary": "A Singaporean and Malaysian breakfast favourite of toasted bread with coconut-and-egg jam, often accompanied by butter, soft-boiled eggs and coffee."
+    },
+    {
+      "id": "140",
+      "name": "Yerba Mate",
+      "category": "Food & Drink",
+      "points": 4,
+      "summary": "A South American infusion traditionally drunk through a metal straw from a shared gourd. An important social ritual as well as a source of caffeine."
+    },
+    {
+      "id": "141",
+      "name": "Penguin",
+      "category": "Nature",
+      "points": 1,
+      "summary": "A flightless bird with an exceptionally smart-looking black-and-white outfit, an ungainly walk and a much more impressive performance underwater."
+    },
+    {
+      "id": "142",
+      "name": "Platypus",
+      "category": "Nature",
+      "points": 2,
+      "summary": "An Australian mammal with a duck-like bill that lays eggs. Early European scientists found its appearance so improbable that some suspected a hoax."
+    },
+    {
+      "id": "143",
+      "name": "Baobab",
+      "category": "Nature",
+      "points": 3,
+      "summary": "A tree with a huge trunk and branches that can look like roots pointing skywards, often associated with the landscapes of Africa and Madagascar."
+    },
+    {
+      "id": "144",
+      "name": "Durian",
+      "category": "Nature",
+      "points": 2,
+      "summary": "A spiky Southeast Asian fruit with creamy flesh and a famously divisive aroma. Its admirers call it the king of fruits; some hotels prefer not to entertain royalty."
+    },
+    {
+      "id": "145",
+      "name": "Stoicism",
+      "category": "Religion & Philosophy",
+      "points": 4,
+      "summary": "An ancient philosophical tradition concerned with virtue, reason and distinguishing what is within our control from what is not. Particularly useful when the train is late."
+    },
+    {
+      "id": "146",
+      "name": "Occam's Razor",
+      "category": "Religion & Philosophy",
+      "points": 5,
+      "summary": "The principle that explanations should not multiply assumptions unnecessarily. Despite its name, it is of very little use in the bathroom."
+    },
+    {
+      "id": "147",
+      "name": "Inflation",
+      "category": "Economics & Finance",
+      "points": 3,
+      "summary": "A general rise in prices that reduces the purchasing power of money. The phenomenon by which an apparently familiar shopping basket becomes a financial surprise."
+    },
+    {
+      "id": "148",
+      "name": "Bretton Woods",
+      "category": "Economics & Finance",
+      "points": 4,
+      "summary": "The 1944 conference in New Hampshire that laid the foundations for the IMF, World Bank and a postwar international monetary system."
+    },
+    {
+      "id": "149",
+      "name": "Short Selling",
+      "category": "Economics & Finance",
+      "points": 4,
+      "summary": "The practice of selling a borrowed asset in the hope of buying it back more cheaply. A financial strategy in which being pessimistic can be profitable, provided one's timing is right."
+    },
+    {
+      "id": "150",
+      "name": "The Turing Test",
+      "category": "Science & Invention",
+      "points": 5,
+      "summary": "A proposed test of machine intelligence based on whether a human evaluator can distinguish a machine's conversational responses from a person's. An increasingly awkward question for modern chatrooms."
+    }
+  ]
+}

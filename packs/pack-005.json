@@ -1,0 +1,357 @@
+{
+  "schema_version": 1,
+  "pack_id": "005",
+  "title": "The Bookends: 1880–1899 and 2000–2010",
+  "cards": [
+    {
+      "id": "201",
+      "name": "Wilhelm Röntgen",
+      "category": "Science & Invention",
+      "points": 4,
+      "summary": "In 1895 this German physicist discovered X-rays, revealing the bones inside a living hand and making medical photography considerably more revealing."
+    },
+    {
+      "id": "202",
+      "name": "Aspirin",
+      "category": "Science & Invention",
+      "points": 2,
+      "summary": "Marketed under its famous name in 1899, this pain-relieving medicine became a household staple for headaches and a variety of other ailments."
+    },
+    {
+      "id": "203",
+      "name": "George Eastman",
+      "category": "Business & Technology",
+      "points": 4,
+      "summary": "The American entrepreneur who introduced the Kodak camera in 1888 and made photography accessible to amateurs. Customers pressed the button; his company did the rest."
+    },
+    {
+      "id": "204",
+      "name": "Eiffel Tower",
+      "category": "Geography",
+      "points": 1,
+      "summary": "Built for the 1889 Paris exposition, this iron landmark was initially disliked by some artists and is now practically compulsory in photographs of the French capital."
+    },
+    {
+      "id": "205",
+      "name": "Statue of Liberty",
+      "category": "Geography",
+      "points": 1,
+      "summary": "Unveiled in New York Harbor in 1886, this gift from France holds a torch and wears a crown with seven rays. An unusually large welcoming committee."
+    },
+    {
+      "id": "206",
+      "name": "Jack the Ripper",
+      "category": "Historical Figure",
+      "points": 3,
+      "summary": "The unidentified murderer associated with London's Whitechapel district in 1888, whose identity has generated more theories than convincing answers."
+    },
+    {
+      "id": "207",
+      "name": "Oscar Wilde",
+      "category": "Arts & Literature",
+      "points": 3,
+      "summary": "Irish wit and playwright whose 1895 comedy The Importance of Being Earnest made mistaken identities and cucumber sandwiches into high art."
+    },
+    {
+      "id": "208",
+      "name": "The Picture of Dorian Gray",
+      "category": "Arts & Literature",
+      "points": 4,
+      "summary": "An 1890 novel about a handsome young man whose portrait bears the consequences of his conduct while he remains mysteriously youthful."
+    },
+    {
+      "id": "209",
+      "name": "Sherlock Holmes",
+      "category": "Arts & Literature",
+      "points": 1,
+      "summary": "The fictional detective introduced in 1887, known for deduction, a Baker Street address and a companion named Watson."
+    },
+    {
+      "id": "210",
+      "name": "Dracula",
+      "category": "Arts & Literature",
+      "points": 2,
+      "summary": "Bram Stoker's 1897 novel introduced a Transylvanian count with unusual sleeping arrangements, an aversion to daylight and a rather restrictive liquid diet."
+    },
+    {
+      "id": "211",
+      "name": "The War of the Worlds",
+      "category": "Arts & Literature",
+      "points": 3,
+      "summary": "H. G. Wells's 1898 novel imagines Martians invading England, only to encounter a problem that human civilisation has long learned to live with."
+    },
+    {
+      "id": "212",
+      "name": "The Time Machine",
+      "category": "Arts & Literature",
+      "points": 3,
+      "summary": "An 1895 H. G. Wells novel in which an inventor visits the distant future and encounters the Eloi and Morlocks. A rather ambitious use of a weekend."
+    },
+    {
+      "id": "213",
+      "name": "Claude Monet",
+      "category": "Arts",
+      "points": 3,
+      "summary": "French Impressionist painter who produced his Rouen Cathedral series in the 1890s, demonstrating how dramatically the same building changes with the light."
+    },
+    {
+      "id": "214",
+      "name": "The Starry Night",
+      "category": "Arts",
+      "points": 2,
+      "summary": "Vincent van Gogh's 1889 painting of a swirling night sky over a village, with a tall cypress in the foreground."
+    },
+    {
+      "id": "215",
+      "name": "The Scream",
+      "category": "Arts",
+      "points": 2,
+      "summary": "Edvard Munch's 1893 image of a distressed figure beneath a vivid sky. An enduring visual shorthand for discovering one's inbox on Monday morning."
+    },
+    {
+      "id": "216",
+      "name": "The Nutcracker",
+      "category": "Music",
+      "points": 2,
+      "summary": "Tchaikovsky's 1892 ballet involving a Christmas gift, a mouse king and a realm of sweets. An exceptionally elaborate evening for a wooden toy."
+    },
+    {
+      "id": "217",
+      "name": "The Moulin Rouge",
+      "category": "Geography",
+      "points": 3,
+      "summary": "Parisian cabaret opened in 1889, famous for its red windmill and exuberant can-can dancing."
+    },
+    {
+      "id": "218",
+      "name": "The Lumière Brothers",
+      "category": "Film & Television",
+      "points": 4,
+      "summary": "French pioneers who presented a programme of projected motion pictures to a paying Paris audience in 1895. Going to the pictures was never quite the same again."
+    },
+    {
+      "id": "219",
+      "name": "The First Modern Olympics",
+      "category": "Historical Event",
+      "points": 3,
+      "summary": "Held in Athens in 1896, this revival of an ancient sporting festival brought international competitors together in Greece."
+    },
+    {
+      "id": "220",
+      "name": "The Dreyfus Affair",
+      "category": "Historical Event",
+      "points": 5,
+      "summary": "A scandal beginning in 1894 when a French Jewish army officer was wrongfully convicted of treason, dividing France and inspiring Émile Zola's famous public accusation."
+    },
+    {
+      "id": "221",
+      "name": "The Boxer Rebellion",
+      "category": "Historical Event",
+      "points": 4,
+      "summary": "An anti-foreign uprising in China that began in 1899 and culminated in international military intervention the following year."
+    },
+    {
+      "id": "222",
+      "name": "The Fashoda Incident",
+      "category": "Historical Event",
+      "points": 5,
+      "summary": "An 1898 diplomatic confrontation between Britain and France over competing imperial ambitions in what is now South Sudan."
+    },
+    {
+      "id": "223",
+      "name": "The Diesel Engine",
+      "category": "Science & Invention",
+      "points": 3,
+      "summary": "Rudolf Diesel developed this compression-ignition engine in the 1890s. Its fuel ignites through the heat of compressed air rather than a spark plug."
+    },
+    {
+      "id": "224",
+      "name": "The Safety Bicycle",
+      "category": "Science & Invention",
+      "points": 4,
+      "summary": "Popularised in the 1880s, this two-wheeled design with similarly sized wheels and chain drive made cycling considerably less precarious than the penny-farthing."
+    },
+    {
+      "id": "225",
+      "name": "The Zipper",
+      "category": "Everyday Life",
+      "points": 2,
+      "summary": "An early version of this fastening device was patented in 1893 by Whitcomb Judson. Later improvements made it a convenient alternative to a long row of buttons."
+    },
+    {
+      "id": "226",
+      "name": "Modest Mouse",
+      "category": "Music",
+      "points": 4,
+      "summary": "American indie rock band whose 2004 hit Float On brought their distinctive blend of anxious lyrics and surprisingly buoyant music to a much wider audience."
+    },
+    {
+      "id": "227",
+      "name": "The Postal Service",
+      "category": "Music",
+      "points": 5,
+      "summary": "An electronic indie-pop collaboration between Ben Gibbard and Jimmy Tamborello, known for the 2003 album Give Up and for exchanging recordings by mail."
+    },
+    {
+      "id": "228",
+      "name": "Gorillaz",
+      "category": "Music",
+      "points": 3,
+      "summary": "A virtual band whose 2001 debut introduced animated musicians and a catchy single named after Clint Eastwood."
+    },
+    {
+      "id": "229",
+      "name": "Amy Winehouse",
+      "category": "Music",
+      "points": 2,
+      "summary": "British singer whose 2006 album Back to Black combined soul influences, distinctive vocals and a towering beehive hairstyle."
+    },
+    {
+      "id": "230",
+      "name": "Daft Punk",
+      "category": "Music",
+      "points": 3,
+      "summary": "French electronic duo whose 2001 album Discovery helped make their futuristic sound internationally famous. Their helmets rather simplified the problem of celebrity haircuts."
+    },
+    {
+      "id": "231",
+      "name": "Spirited Away",
+      "category": "Film & Television",
+      "points": 3,
+      "summary": "Hayao Miyazaki's 2001 animated film about a girl working in a supernatural bathhouse after her parents undergo an unfortunate transformation involving pigs."
+    },
+    {
+      "id": "232",
+      "name": "Amélie",
+      "category": "Film & Television",
+      "points": 3,
+      "summary": "A 2001 French film about a shy Parisian waitress who secretly improves other people's lives, with a travelling garden gnome among her more inventive schemes."
+    },
+    {
+      "id": "233",
+      "name": "Crouching Tiger, Hidden Dragon",
+      "category": "Film & Television",
+      "points": 3,
+      "summary": "Ang Lee's 2000 martial arts film about a stolen sword, forbidden love and characters who treat the laws of gravity as polite suggestions."
+    },
+    {
+      "id": "234",
+      "name": "The Lord of the Rings (Film Trilogy)",
+      "category": "Film & Television",
+      "points": 1,
+      "summary": "Three epic films released between 2001 and 2003, in which an unlikely fellowship attempts to dispose of a particularly troublesome piece of jewellery."
+    },
+    {
+      "id": "235",
+      "name": "Borat",
+      "category": "Film & Television",
+      "points": 3,
+      "summary": "A fictional Kazakh television reporter whose 2006 mockumentary uses an outrageous persona to expose the prejudices and absurdities of the people he encounters."
+    },
+    {
+      "id": "236",
+      "name": "The Office (UK)",
+      "category": "Film & Television",
+      "points": 3,
+      "summary": "A 2001 British mockumentary comedy about a paper company in Slough, featuring a manager whose attempts at popularity are considerably less successful than he imagines."
+    },
+    {
+      "id": "237",
+      "name": "YouTube",
+      "category": "Business & Technology",
+      "points": 1,
+      "summary": "Launched in 2005, this video-sharing website made it possible for almost anyone to broadcast their talents, tutorials or questionable experiments to the world."
+    },
+    {
+      "id": "238",
+      "name": "Wikipedia",
+      "category": "Business & Technology",
+      "points": 1,
+      "summary": "An online encyclopedia launched in 2001, written collaboratively by volunteers and frequently consulted by people who were supposed to be doing something else."
+    },
+    {
+      "id": "239",
+      "name": "iPod",
+      "category": "Business & Technology",
+      "points": 2,
+      "summary": "Apple's portable music player launched in 2001, promising a substantial music collection in one's pocket and making the click wheel instantly recognisable."
+    },
+    {
+      "id": "240",
+      "name": "iPhone",
+      "category": "Business & Technology",
+      "points": 1,
+      "summary": "Introduced by Apple in 2007, this touchscreen device combined a mobile phone, music player and internet communicator, helping redefine the smartphone."
+    },
+    {
+      "id": "241",
+      "name": "Nintendo Wii",
+      "category": "Business & Technology",
+      "points": 2,
+      "summary": "A 2006 games console that persuaded families to bowl, play tennis and swing imaginary golf clubs in their living rooms."
+    },
+    {
+      "id": "242",
+      "name": "USB Flash Drive",
+      "category": "Business & Technology",
+      "points": 2,
+      "summary": "A pocket-sized storage device that became commercially available around 2000, replacing many floppy disks and making it easy to carry files almost anywhere."
+    },
+    {
+      "id": "243",
+      "name": "Bitcoin",
+      "category": "Economics & Finance",
+      "points": 2,
+      "summary": "A decentralised digital currency launched in 2009 under the name Satoshi Nakamoto. Its early users had no shortage of opportunities to regret spending it."
+    },
+    {
+      "id": "244",
+      "name": "The Euro",
+      "category": "Economics & Finance",
+      "points": 2,
+      "summary": "The currency whose banknotes and coins entered circulation in 2002, allowing travellers across much of Europe to stop collecting unfamiliar small change."
+    },
+    {
+      "id": "245",
+      "name": "The Global Financial Crisis",
+      "category": "Historical Event",
+      "points": 3,
+      "summary": "A worldwide financial upheaval that intensified in 2008, exposing the dangers of complex mortgage-related investments and excessive leverage."
+    },
+    {
+      "id": "246",
+      "name": "Lehman Brothers",
+      "category": "Economics & Finance",
+      "points": 4,
+      "summary": "An American investment bank whose bankruptcy in September 2008 became a defining symbol of the global financial crisis."
+    },
+    {
+      "id": "247",
+      "name": "The Human Genome Project",
+      "category": "Science & Invention",
+      "points": 4,
+      "summary": "An international scientific effort declared complete in 2003, producing a reference sequence of human DNA and revealing an extraordinary amount of biological fine print."
+    },
+    {
+      "id": "248",
+      "name": "The Large Hadron Collider",
+      "category": "Science & Invention",
+      "points": 4,
+      "summary": "A giant particle accelerator near Geneva that first circulated beams in 2008, allowing scientists to investigate matter by colliding particles at enormous energies."
+    },
+    {
+      "id": "249",
+      "name": "Beijing Olympics (2008)",
+      "category": "Historical Event",
+      "points": 2,
+      "summary": "A summer sporting festival remembered for its spectacular opening ceremony, the Bird's Nest stadium and remarkable performances by Usain Bolt and Michael Phelps."
+    },
+    {
+      "id": "250",
+      "name": "The Burj Khalifa",
+      "category": "Geography",
+      "points": 3,
+      "summary": "Opened in Dubai in 2010, this skyscraper rises 828 metres into the sky. A very ambitious solution to the problem of finding a room with a view."
+    }
+  ]
+}
